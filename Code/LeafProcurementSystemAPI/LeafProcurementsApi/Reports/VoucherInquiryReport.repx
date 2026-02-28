@@ -1,0 +1,229 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XtraReportsLayoutSerializer SerializerVersion="19.2.7.0" Ref="1" ControlType="DevExpress.XtraReports.UI.XtraReport, DevExpress.XtraReports.v19.2, Version=19.2.7.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Name="VoucherInquiryReport" Landscape="true" Margins="21, 23, 378, 17" PageWidth="1100" PageHeight="850" Version="19.2" DataMember="rpt_VocherInquiry" DataSource="#Ref-0">
+  <Parameters>
+    <Item1 Ref="4" Description="Voucher" ValueSourceSettings="#Ref-2" Name="Voucher" />
+  </Parameters>
+  <Bands>
+    <Item1 Ref="5" ControlType="TopMarginBand" Name="topMarginBand1" HeightF="377.999969" BackColor="White">
+      <Controls>
+        <Item1 Ref="6" ControlType="XRLabel" Name="label10" Multiline="true" Text="Encashement Date:" TextAlignment="MiddleLeft" SizeF="154.999908,30.5" LocationFloat="0, 328.6667" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="7" UseFont="false" UseTextAlignment="false" />
+        </Item1>
+        <Item2 Ref="8" ControlType="XRLabel" Name="label11" TextFormatString="{0:MMMM d, yyyy}" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="296.018982,30.50003" LocationFloat="154.999908, 328.6667" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="9" EventName="BeforePrint" PropertyName="Text" Expression="[EncashmentDate]" />
+          </ExpressionBindings>
+          <StylePriority Ref="10" UseFont="false" UseTextAlignment="false" />
+        </Item2>
+        <Item3 Ref="11" ControlType="XRLabel" Name="label2" Multiline="true" Text="Status:" TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="343.518829, 278.666626" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="12" UseFont="false" UseTextAlignment="false" />
+        </Item3>
+        <Item4 Ref="13" ControlType="XRLabel" Name="label5" Multiline="true" Text="Lot Code:" TextAlignment="MiddleLeft" SizeF="129.16658,30.5" LocationFloat="1.27156572E-05, 278.666656" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="14" UseFont="false" UseTextAlignment="false" />
+        </Item4>
+        <Item5 Ref="15" ControlType="XRLabel" Name="label6" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="214.352249,30.50003" LocationFloat="129.166534, 278.666626" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="16" EventName="BeforePrint" PropertyName="Text" Expression="[LotNo]" />
+          </ExpressionBindings>
+          <StylePriority Ref="17" UseFont="false" UseTextAlignment="false" />
+        </Item5>
+        <Item6 Ref="18" ControlType="XRLabel" Name="label7" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="192.672913,30.50003" LocationFloat="497.685455, 278.666626" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="19" EventName="BeforePrint" PropertyName="Text" Expression="[Status]" />
+          </ExpressionBindings>
+          <StylePriority Ref="20" UseFont="false" UseTextAlignment="false" />
+        </Item6>
+        <Item7 Ref="21" ControlType="XRLabel" Name="label8" Multiline="true" Text="Payment Mode:" TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="691.924438, 278.666718" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="22" UseFont="false" UseTextAlignment="false" />
+        </Item7>
+        <Item8 Ref="23" ControlType="XRLabel" Name="label9" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="209.908936,30.50003" LocationFloat="846.091064, 278.666718" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="24" EventName="BeforePrint" PropertyName="Text" Expression="[PaymentMode]" />
+          </ExpressionBindings>
+          <StylePriority Ref="25" UseFont="false" UseTextAlignment="false" />
+        </Item8>
+        <Item9 Ref="26" ControlType="XRLabel" Name="label32" Multiline="true" Text="Grower Name:" TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="343.5189, 149.166672" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="27" UseFont="false" UseTextAlignment="false" />
+        </Item9>
+        <Item10 Ref="28" ControlType="XRLabel" Name="label34" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="192.672913,30.5000153" LocationFloat="497.6855, 149.166672" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="29" EventName="BeforePrint" PropertyName="Text" Expression="[GrowerName]" />
+          </ExpressionBindings>
+          <StylePriority Ref="30" UseFont="false" UseTextAlignment="false" />
+        </Item10>
+        <Item11 Ref="31" ControlType="XRLabel" Name="label29" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="214.35231,30.5" LocationFloat="129.16658, 149.166672" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="32" EventName="BeforePrint" PropertyName="Text" Expression="[VoucherCode]" />
+          </ExpressionBindings>
+          <StylePriority Ref="33" UseFont="false" UseTextAlignment="false" />
+        </Item11>
+        <Item12 Ref="34" ControlType="XRLabel" Name="label40" Multiline="true" Text="Amount Paid:" TextAlignment="MiddleLeft" SizeF="129.1666,30.5" LocationFloat="1.27156572E-05, 190" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="35" UseFont="false" UseTextAlignment="false" />
+        </Item12>
+        <Item13 Ref="36" ControlType="XRLabel" Name="label38" TextFormatString="{0:#.00}" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="214.35231,30.50003" LocationFloat="129.16658, 189.999969" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="37" EventName="BeforePrint" PropertyName="Text" Expression="[AmountPaid]" />
+          </ExpressionBindings>
+          <StylePriority Ref="38" UseFont="false" UseTextAlignment="false" />
+        </Item13>
+        <Item14 Ref="39" ControlType="XRLabel" Name="label44" Multiline="true" Text="Due Date:" TextAlignment="MiddleLeft" SizeF="129.16658,30.5" LocationFloat="0, 231.999969" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="40" UseFont="false" UseTextAlignment="false" />
+        </Item14>
+        <Item15 Ref="41" ControlType="XRLabel" Name="label43" TextFormatString="{0:MMMM d, yyyy}" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="214.352249,30.50003" LocationFloat="129.166534, 231.999939" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="42" EventName="BeforePrint" PropertyName="Text" Expression="[DueDate]" />
+          </ExpressionBindings>
+          <StylePriority Ref="43" UseFont="false" UseTextAlignment="false" />
+        </Item15>
+        <Item16 Ref="44" ControlType="XRLabel" Name="label46" TextFormatString="{0:#,#}" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="192.672913,30.50003" LocationFloat="497.685455, 231.999924" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="45" EventName="BeforePrint" PropertyName="Text" Expression="[TotalBales]" />
+          </ExpressionBindings>
+          <StylePriority Ref="46" UseFont="false" UseTextAlignment="false" />
+        </Item16>
+        <Item17 Ref="47" ControlType="XRLabel" Name="label42" Multiline="true" Text="Total Bales:" TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="343.518829, 231.999939" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="48" UseFont="false" UseTextAlignment="false" />
+        </Item17>
+        <Item18 Ref="49" ControlType="XRLabel" Name="label37" TextFormatString="{0:#.00}" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="192.672913,30.50003" LocationFloat="497.6855, 190" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="50" EventName="BeforePrint" PropertyName="Text" Expression="[TotalAmount]" />
+          </ExpressionBindings>
+          <StylePriority Ref="51" UseFont="false" UseTextAlignment="false" />
+        </Item18>
+        <Item19 Ref="52" ControlType="XRLabel" Name="label39" Multiline="true" Text="Total Amount:" TextAlignment="MiddleLeft" SizeF="154.1666,30.5000153" LocationFloat="343.5189, 190.000046" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="53" UseFont="false" UseTextAlignment="false" />
+        </Item19>
+        <Item20 Ref="54" ControlType="XRLabel" Name="label31" Multiline="true" Text="CNIC:" TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="691.924561, 149.166718" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="55" UseFont="false" UseTextAlignment="false" />
+        </Item20>
+        <Item21 Ref="56" ControlType="XRLabel" Name="label33" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="209.908752,30.5000153" LocationFloat="846.091248, 149.166718" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="57" EventName="BeforePrint" PropertyName="Text" Expression="[GrowerCnic]" />
+          </ExpressionBindings>
+          <StylePriority Ref="58" UseFont="false" UseTextAlignment="false" />
+        </Item21>
+        <Item22 Ref="59" ControlType="XRLabel" Name="label35" Multiline="true" Text="Purchase Date: " TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="691.9245, 190.000046" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="60" UseFont="false" UseTextAlignment="false" />
+        </Item22>
+        <Item23 Ref="61" ControlType="XRLabel" Name="label36" TextFormatString="{0:MMMM d, yyyy}" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="209.908936,30.50003" LocationFloat="846.091064, 190.000046" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="62" EventName="BeforePrint" PropertyName="Text" Expression="[PurchaseDate]" />
+          </ExpressionBindings>
+          <StylePriority Ref="63" UseFont="false" UseTextAlignment="false" />
+        </Item23>
+        <Item24 Ref="64" ControlType="XRLabel" Name="label45" Multiline="true" Text="Purchase Center:" TextAlignment="MiddleLeft" SizeF="154.166611,30.5" LocationFloat="691.924438, 232.000015" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="65" UseFont="false" UseTextAlignment="false" />
+        </Item24>
+        <Item25 Ref="66" ControlType="XRLabel" Name="label41" RightToLeft="Yes" Multiline="true" AutoWidth="true" TextAlignment="MiddleRight" SizeF="209.908936,30.50003" LocationFloat="846.091064, 232.000015" Font="Times New Roman, 10.2pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="67" EventName="BeforePrint" PropertyName="Text" Expression="[PurchaseCenter]" />
+          </ExpressionBindings>
+          <StylePriority Ref="68" UseFont="false" UseTextAlignment="false" />
+        </Item25>
+        <Item26 Ref="69" ControlType="XRLabel" Name="label1" Multiline="true" Text="Voucher Inquiry Report" TextAlignment="MiddleCenter" SizeF="627.1667,38.8333359" LocationFloat="217.3584, 40" Font="Arial Rounded MT Bold, 19.8000011pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="70" UseFont="false" UseTextAlignment="false" />
+        </Item26>
+        <Item27 Ref="71" ControlType="XRLabel" Name="label3" Multiline="true" Text="Voucher Code:" TextAlignment="MiddleLeft" SizeF="129.166611,30.5" LocationFloat="0, 149.166672" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="72" UseFont="false" UseTextAlignment="false" />
+        </Item27>
+      </Controls>
+      <StylePriority Ref="73" UseBackColor="false" />
+    </Item1>
+    <Item2 Ref="74" ControlType="DetailBand" Name="detailBand1" HeightF="31.666666">
+      <Controls>
+        <Item1 Ref="75" ControlType="XRTable" Name="table2" TextAlignment="MiddleCenter" SizeF="1056,31.666666" LocationFloat="0, 0" Padding="2,2,0,0,96">
+          <Rows>
+            <Item1 Ref="76" ControlType="XRTableRow" Name="tableRow2" Weight="1">
+              <Cells>
+                <Item1 Ref="77" ControlType="XRTableCell" Name="tableCell8" Weight="1.9048033399212661" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, charSet=0" BorderColor="LightGray" Borders="All">
+                  <ExpressionBindings>
+                    <Item1 Ref="78" EventName="BeforePrint" PropertyName="Text" Expression="[BaleBarCode]" />
+                  </ExpressionBindings>
+                  <StylePriority Ref="79" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item1>
+                <Item2 Ref="80" ControlType="XRTableCell" Name="tableCell9" Weight="2.5412331189772392" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, charSet=0" BorderColor="LightGray" Borders="All">
+                  <ExpressionBindings>
+                    <Item1 Ref="81" EventName="BeforePrint" PropertyName="Text" Expression="[Grade]" />
+                  </ExpressionBindings>
+                  <StylePriority Ref="82" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item2>
+                <Item3 Ref="83" ControlType="XRTableCell" Name="tableCell10" Weight="2.6332463837632991" TextFormatString="{0:#.00}" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, charSet=0" BorderColor="LightGray" Borders="All">
+                  <ExpressionBindings>
+                    <Item1 Ref="84" EventName="BeforePrint" PropertyName="Text" Expression="[GradeRate]" />
+                  </ExpressionBindings>
+                  <StylePriority Ref="85" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item3>
+                <Item4 Ref="86" ControlType="XRTableCell" Name="tableCell11" Weight="2.6373846378069459" TextFormatString="{0:n}" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, charSet=0" BorderColor="LightGray" Borders="All">
+                  <ExpressionBindings>
+                    <Item1 Ref="87" EventName="BeforePrint" PropertyName="Text" Expression="[NetWeight]" />
+                  </ExpressionBindings>
+                  <StylePriority Ref="88" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item4>
+              </Cells>
+            </Item1>
+          </Rows>
+          <StylePriority Ref="89" UseTextAlignment="false" />
+        </Item1>
+      </Controls>
+    </Item2>
+    <Item3 Ref="90" ControlType="BottomMarginBand" Name="bottomMarginBand1" HeightF="17" />
+    <Item4 Ref="91" ControlType="GroupHeaderBand" Name="GroupHeader1" HeightF="41.6666679">
+      <Controls>
+        <Item1 Ref="92" ControlType="XRTable" Name="table1" TextAlignment="MiddleCenter" SizeF="1056,41.6666679" LocationFloat="0, 0" ForeColor="White" BackColor="Black" Padding="2,2,0,0,96">
+          <Rows>
+            <Item1 Ref="93" ControlType="XRTableRow" Name="tableRow1" Weight="1">
+              <Cells>
+                <Item1 Ref="94" ControlType="XRTableCell" Name="tableCell1" Weight="1.9048033399212661" Multiline="true" Text="Bar Code" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                  <StylePriority Ref="95" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item1>
+                <Item2 Ref="96" ControlType="XRTableCell" Name="tableCell2" Weight="2.5412323467658879" Multiline="true" Text="Grade" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                  <StylePriority Ref="97" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item2>
+                <Item3 Ref="98" ControlType="XRTableCell" Name="tableCell3" Weight="2.6332475069798109" Multiline="true" Text="Grade Rate" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                  <StylePriority Ref="99" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item3>
+                <Item4 Ref="100" ControlType="XRTableCell" Name="tableCell4" Weight="2.6373842868017858" Multiline="true" Text="Weight" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                  <StylePriority Ref="101" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item4>
+              </Cells>
+            </Item1>
+          </Rows>
+          <StylePriority Ref="102" UseForeColor="false" UseBackColor="false" UseTextAlignment="false" />
+        </Item1>
+      </Controls>
+    </Item4>
+    <Item5 Ref="103" ControlType="GroupFooterBand" Name="GroupFooter1" HeightF="31.666666">
+      <Controls>
+        <Item1 Ref="104" ControlType="XRTable" Name="table3" TextAlignment="MiddleCenter" SizeF="1056,31.666666" LocationFloat="0, 0" Padding="2,2,0,0,96">
+          <Rows>
+            <Item1 Ref="105" ControlType="XRTableRow" Name="tableRow3" Weight="1">
+              <Cells>
+                <Item1 Ref="106" ControlType="XRTableCell" Name="tableCell15" Weight="1.0703260624272517" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, charSet=0" BorderColor="LightGray" Borders="All">
+                  <StylePriority Ref="107" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item1>
+                <Item2 Ref="108" ControlType="XRTableCell" Name="tableCell17" Weight="6.50681186275097" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, charSet=0" BorderColor="LightGray" Borders="All">
+                  <StylePriority Ref="109" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item2>
+                <Item3 Ref="110" ControlType="XRTableCell" Name="tableCell26" Weight="2.8228613883818268" TextFormatString="{0:n}" Multiline="true" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                  <Summary Ref="111" Running="Group" />
+                  <ExpressionBindings>
+                    <Item1 Ref="112" EventName="BeforePrint" PropertyName="Text" Expression="sumSum([NetWeight])" />
+                  </ExpressionBindings>
+                  <StylePriority Ref="113" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                </Item3>
+              </Cells>
+            </Item1>
+          </Rows>
+          <StylePriority Ref="114" UseTextAlignment="false" />
+        </Item1>
+      </Controls>
+    </Item5>
+  </Bands>
+  <ComponentStorage>
+    <Item1 Ref="0" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v19.2" Name="sqlDataSource1" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTEiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJTdG9yZWRQcm9jUXVlcnkiIE5hbWU9InJwdF9Wb2NoZXJJbnF1aXJ5Ij48UGFyYW1ldGVyIE5hbWU9IkBWb2NoZXIiIFR5cGU9IkRldkV4cHJlc3MuRGF0YUFjY2Vzcy5FeHByZXNzaW9uIj4oU3lzdGVtLlN0cmluZykoP1ZvdWNoZXIpPC9QYXJhbWV0ZXI+PFByb2NOYW1lPnJwdF9Wb2NoZXJJbnF1aXJ5PC9Qcm9jTmFtZT48L1F1ZXJ5PjxSZXN1bHRTY2hlbWE+PERhdGFTZXQgTmFtZT0ic3FsRGF0YVNvdXJjZTEiPjxWaWV3IE5hbWU9InJwdF9Wb2NoZXJJbnF1aXJ5Ij48RmllbGQgTmFtZT0iVm91Y2hlckNvZGUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iR3Jvd2VyTmFtZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJHcm93ZXJDbmljIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlB1cmNoYXNlRGF0ZSIgVHlwZT0iRGF0ZVRpbWUiIC8+PEZpZWxkIE5hbWU9IkR1ZURhdGUiIFR5cGU9IkRhdGVUaW1lIiAvPjxGaWVsZCBOYW1lPSJQYXltZW50TW9kZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJQdXJjaGFzZUNlbnRlciIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJMb3RObyIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJUb3RhbEFtb3VudCIgVHlwZT0iRGVjaW1hbCIgLz48RmllbGQgTmFtZT0iU3RhdHVzIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkFtb3VudFBhaWQiIFR5cGU9IkRlY2ltYWwiIC8+PEZpZWxkIE5hbWU9IkVuY2FzaG1lbnREYXRlIiBUeXBlPSJEYXRlVGltZSIgLz48RmllbGQgTmFtZT0iVG90YWxCYWxlcyIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkJhbGVCYXJDb2RlIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkdyYWRlIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkdyYWRlUmF0ZSIgVHlwZT0iU2luZ2xlIiAvPjxGaWVsZCBOYW1lPSJOZXRXZWlnaHQiIFR5cGU9IlNpbmdsZSIgLz48RmllbGQgTmFtZT0iQW1vdW50IiBUeXBlPSJEZWNpbWFsIiAvPjwvVmlldz48L0RhdGFTZXQ+PC9SZXN1bHRTY2hlbWE+PENvbm5lY3Rpb25PcHRpb25zIENsb3NlQ29ubmVjdGlvbj0idHJ1ZSIgLz48L1NxbERhdGFTb3VyY2U+" />
+    <Item2 Ref="115" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v19.2" Name="sqlDataSource2" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTIiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJDdXN0b21TcWxRdWVyeSIgTmFtZT0iUXVlcnkiPjxTcWw+c2VsZWN0IFZvdWNoZXJDb2RlIGZyb20gQmFsZVJlZ2lzdGVyYXRpb25Wb3VjaGVycyB3aGVyZSBJc0FjdGl2ZT0xIGFuZCBJc0RlbGV0ZWQ9MDwvU3FsPjwvUXVlcnk+PFJlc3VsdFNjaGVtYT48RGF0YVNldCBOYW1lPSJzcWxEYXRhU291cmNlMiI+PFZpZXcgTmFtZT0iUXVlcnkiPjxGaWVsZCBOYW1lPSJWb3VjaGVyQ29kZSIgVHlwZT0iU3RyaW5nIiAvPjwvVmlldz48L0RhdGFTZXQ+PC9SZXN1bHRTY2hlbWE+PENvbm5lY3Rpb25PcHRpb25zIENsb3NlQ29ubmVjdGlvbj0idHJ1ZSIgLz48L1NxbERhdGFTb3VyY2U+" />
+  </ComponentStorage>
+  <ObjectStorage>
+    <Item1 Ref="2" ObjectType="DevExpress.XtraReports.Parameters.DynamicListLookUpSettings, DevExpress.Printing.v19.2.Core" DataSource="#Ref-115" DataMember="Query" ValueMember="VoucherCode" DisplayMember="VoucherCode" />
+  </ObjectStorage>
+</XtraReportsLayoutSerializer>

@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XtraReportsLayoutSerializer SerializerVersion="20.2.3.0" Ref="0" ControlType="DevExpress.XtraReports.UI.XtraReport, DevExpress.XtraReports.v20.2, Version=20.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Name="DepotWiseBalesTrackingReport" VerticalContentSplitting="Smart" HorizontalContentSplitting="Smart" Landscape="true" Margins="33, 40, 0, 100" PageWidth="1100" PageHeight="850" Version="20.2" Font="Arial, 9.75pt">
+  <Parameters>
+    <Item1 Ref="2" Description="From Date" ValueInfo="2022-08-04" Name="fromDate" Type="#Ref-1" />
+    <Item2 Ref="3" Description="To Date" ValueInfo="2022-08-04" Name="toDate" Type="#Ref-1" />
+    <Item3 Ref="6" Description="Warehouse" ValueSourceSettings="#Ref-4" MultiValue="true" Name="warehouse" />
+  </Parameters>
+  <Bands>
+    <Item1 Ref="7" ControlType="DetailBand" Name="Detail" HeightF="125">
+      <Controls>
+        <Item1 Ref="9" ControlType="XRCrossTab" Name="crossTab1" GeneralStyleName="crossTabGeneralStyle1" DataAreaStyleName="crossTabDataStyle1" HeaderAreaStyleName="crossTabHeaderStyle1" TotalAreaStyleName="crossTabTotalStyle1" DataSource="#Ref-8" DataMember="rpt_WarehouseWiseBaleTrackingReport" SizeF="867.2385,125" LocationFloat="0,0">
+          <LayoutOptions Ref="10" />
+          <PrintOptions Ref="11" />
+          <RowFields>
+            <Item1 Ref="12" FieldName="GTNDate" />
+            <Item2 Ref="13" FieldName="WarehouseName" />
+          </RowFields>
+          <ColumnFields>
+            <Item1 Ref="14" FieldName="PurchaseCenter" />
+          </ColumnFields>
+          <DataFields>
+            <Item1 Ref="15" FieldName="PurchasedBales" />
+            <Item2 Ref="16" FieldName="DispatchBales" />
+            <Item3 Ref="17" FieldName="Variance" />
+          </DataFields>
+          <ColumnDefinitions>
+            <Item1 Ref="18" Width="87.17243" />
+            <Item2 Ref="19" Width="101.755753" />
+            <Item3 Ref="20" Width="104.425377" />
+            <Item4 Ref="21" Width="104.425377" />
+            <Item5 Ref="22" Width="104.425377" />
+            <Item6 Ref="23" Width="121.678062" />
+            <Item7 Ref="24" Width="121.678062" />
+            <Item8 Ref="25" Width="121.678062" />
+          </ColumnDefinitions>
+          <RowDefinitions>
+            <Item1 Ref="26" Height="25" />
+            <Item2 Ref="27" Height="25" />
+            <Item3 Ref="28" Height="25" />
+            <Item4 Ref="29" Height="25" />
+            <Item5 Ref="30" Height="25" />
+          </RowDefinitions>
+          <Cells>
+            <Item1 Ref="31" ControlType="XRCrossTabCell" Name="crossTabDataCell1" ColumnIndex="2" RowIndex="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item2 Ref="32" ControlType="XRCrossTabCell" Name="crossTabHeaderCell2" ColumnIndex="2" RowIndex="0" ColumnSpan="3" TextAlignment="MiddleCenter" Font="Arial, 12pt, style=Bold, charSet=0" />
+            <Item3 Ref="33" ControlType="XRCrossTabCell" Name="crossTabHeaderCell3" ColumnIndex="0" RowIndex="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item4 Ref="34" ControlType="XRCrossTabCell" Name="crossTabHeaderCell5" ColumnIndex="1" RowIndex="0" RowSpan="2" Text="Warehouse" TextAlignment="MiddleCenter" Font="Arial, 12pt, style=Bold, charSet=0" />
+            <Item5 Ref="35" ControlType="XRCrossTabCell" Name="crossTabHeaderCell6" ColumnIndex="1" RowIndex="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item6 Ref="36" ControlType="XRCrossTabCell" Name="crossTabHeaderCell7" TextFormatString="Total {0:MM/dd/yyyy}" ColumnIndex="0" RowIndex="3" ColumnSpan="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item7 Ref="37" ControlType="XRCrossTabCell" Name="crossTabTotalCell2" ColumnIndex="2" RowIndex="3" />
+            <Item8 Ref="38" ControlType="XRCrossTabCell" Name="crossTabHeaderCell11" ColumnIndex="0" RowIndex="0" RowSpan="2" Text="GTNDate" TextAlignment="MiddleCenter" Font="Arial, 12pt, style=Bold, charSet=0" />
+            <Item9 Ref="39" ControlType="XRCrossTabCell" Name="crossTabHeaderCell13" ColumnIndex="0" RowIndex="4" ColumnSpan="2" Text="Grand Total" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item10 Ref="40" ControlType="XRCrossTabCell" Name="crossTabTotalCell4" ColumnIndex="2" RowIndex="4" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item11 Ref="41" ControlType="XRCrossTabCell" Name="crossTabHeaderCell14" ColumnIndex="5" RowIndex="0" ColumnSpan="3" Text="Grand Total" TextAlignment="MiddleCenter" Font="Arial, 12pt, style=Bold, charSet=0" />
+            <Item12 Ref="42" ControlType="XRCrossTabCell" Name="crossTabTotalCell5" ColumnIndex="5" RowIndex="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item13 Ref="43" ControlType="XRCrossTabCell" Name="crossTabTotalCell6" ColumnIndex="5" RowIndex="4" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item14 Ref="44" ControlType="XRCrossTabCell" Name="crossTabTotalCell8" ColumnIndex="5" RowIndex="3" />
+            <Item15 Ref="45" ControlType="XRCrossTabCell" Name="crossTabHeaderCell15" ColumnIndex="2" RowIndex="1" Text="Purchased Bales" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item16 Ref="46" ControlType="XRCrossTabCell" Name="crossTabHeaderCell16" ColumnIndex="3" RowIndex="1" Text="Dispatch Bales" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item17 Ref="47" ControlType="XRCrossTabCell" Name="crossTabHeaderCell17" ColumnIndex="5" RowIndex="1" Text="Purchased Bales" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item18 Ref="48" ControlType="XRCrossTabCell" Name="crossTabHeaderCell18" ColumnIndex="6" RowIndex="1" Text="Dispatch Bales" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item19 Ref="49" ControlType="XRCrossTabCell" Name="crossTabDataCell2" ColumnIndex="3" RowIndex="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item20 Ref="50" ControlType="XRCrossTabCell" Name="crossTabTotalCell10" ColumnIndex="6" RowIndex="2" TextAlignment="MiddleCenter" />
+            <Item21 Ref="51" ControlType="XRCrossTabCell" Name="crossTabTotalCell11" ColumnIndex="3" RowIndex="4" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item22 Ref="52" ControlType="XRCrossTabCell" Name="crossTabTotalCell13" ColumnIndex="3" RowIndex="3" />
+            <Item23 Ref="53" ControlType="XRCrossTabCell" Name="crossTabTotalCell15" ColumnIndex="6" RowIndex="4" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item24 Ref="54" ControlType="XRCrossTabCell" Name="crossTabTotalCell17" ColumnIndex="6" RowIndex="3" />
+            <Item25 Ref="55" ControlType="XRCrossTabCell" Name="crossTabHeaderCell19" ColumnIndex="4" RowIndex="1" Text="Variance" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item26 Ref="56" ControlType="XRCrossTabCell" Name="crossTabHeaderCell20" ColumnIndex="7" RowIndex="1" Text="Variance" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item27 Ref="57" ControlType="XRCrossTabCell" Name="crossTabDataCell3" ColumnIndex="4" RowIndex="2" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item28 Ref="58" ControlType="XRCrossTabCell" Name="crossTabTotalCell19" ColumnIndex="7" RowIndex="2" TextAlignment="MiddleCenter" />
+            <Item29 Ref="59" ControlType="XRCrossTabCell" Name="crossTabTotalCell20" ColumnIndex="4" RowIndex="4" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item30 Ref="60" ControlType="XRCrossTabCell" Name="crossTabTotalCell22" ColumnIndex="4" RowIndex="3" />
+            <Item31 Ref="61" ControlType="XRCrossTabCell" Name="crossTabTotalCell24" ColumnIndex="7" RowIndex="4" TextAlignment="MiddleCenter" Font="Arial, 9.75pt, style=Bold, charSet=0" />
+            <Item32 Ref="62" ControlType="XRCrossTabCell" Name="crossTabTotalCell26" ColumnIndex="7" RowIndex="3" />
+          </Cells>
+        </Item1>
+      </Controls>
+    </Item1>
+    <Item2 Ref="63" ControlType="TopMarginBand" Name="TopMargin" HeightF="0" />
+    <Item3 Ref="64" ControlType="BottomMarginBand" Name="BottomMargin" />
+    <Item4 Ref="65" ControlType="PageHeaderBand" Name="PageHeader" HeightF="169.791672">
+      <Controls>
+        <Item1 Ref="66" ControlType="XRLabel" Name="label2" Multiline="true" Text="From Date:" TextAlignment="TopCenter" SizeF="117.708344,23" LocationFloat="162.5,74.08333" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="67" UseFont="false" UseTextAlignment="false" />
+        </Item1>
+        <Item2 Ref="68" ControlType="XRLabel" Name="label5" TextFormatString="{0:MM/dd/yyyy}" Multiline="true" TextAlignment="TopLeft" SizeF="138.541641,23" LocationFloat="280.208374,74.08333" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="69" EventName="BeforePrint" PropertyName="Text" Expression="?fromDate" />
+          </ExpressionBindings>
+          <StylePriority Ref="70" UseFont="false" UseTextAlignment="false" />
+        </Item2>
+        <Item3 Ref="71" ControlType="XRLabel" Name="label6" Multiline="true" Text="To Date:" TextAlignment="TopCenter" SizeF="107.291626,23" LocationFloat="567.2916,74.08333" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="72" UseFont="false" UseTextAlignment="false" />
+        </Item3>
+        <Item4 Ref="73" ControlType="XRLabel" Name="label7" TextFormatString="{0:MM/dd/yyyy}" Multiline="true" TextAlignment="TopLeft" SizeF="138.541641,23" LocationFloat="674.5832,74.08333" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="74" EventName="BeforePrint" PropertyName="Text" Expression="?toDate" />
+          </ExpressionBindings>
+          <StylePriority Ref="75" UseFont="false" UseTextAlignment="false" />
+        </Item4>
+        <Item5 Ref="76" ControlType="XRLabel" Name="label3" Multiline="true" Text="Depot: " TextAlignment="TopCenter" SizeF="129.166611,23" LocationFloat="0,117.916679" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="77" UseFont="false" UseTextAlignment="false" />
+        </Item5>
+        <Item6 Ref="78" ControlType="XRLabel" Name="label4" TextFormatString="{0}" RightToLeft="Yes" Multiline="true" TextAlignment="MiddleRight" SizeF="910.8332,22.9999847" LocationFloat="129.166656,117.916679" Font="Trebuchet MS, 11.25pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="79" EventName="BeforePrint" PropertyName="Text" Expression="?warehouse" />
+          </ExpressionBindings>
+          <StylePriority Ref="80" UseFont="false" UseTextAlignment="false" />
+        </Item6>
+        <Item7 Ref="81" ControlType="XRLabel" Name="label1" Multiline="true" Text="Warehouse Wise Bales Tracking Report" TextAlignment="MiddleCenter" SizeF="581.2499,51.125" LocationFloat="239.583328,10.0000067" Font="Arial Rounded MT Bold, 20.25pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="82" UseFont="false" UseTextAlignment="false" />
+        </Item7>
+      </Controls>
+    </Item4>
+  </Bands>
+  <StyleSheet>
+    <Item1 Ref="83" Name="TitleStyle" BorderStyle="Inset" Padding="2,2,0,0,100" Font="Arial, 18pt" StringFormat="Near;Near;0;None;Character;Default" />
+    <Item2 Ref="84" Name="crossTabGeneralStyle1" BorderStyle="Inset" Padding="2,2,0,0,100" Font="Arial, 9.75pt" ForeColor="Black" BackColor="White" BorderColor="255,160,160,160" Sides="All" StringFormat="Near;Near;0;None;Character;Default" />
+    <Item3 Ref="85" Name="crossTabHeaderStyle1" BorderStyle="Inset" BackColor="255,240,240,240" StringFormat="Near;Center;0;None;Character;Default" TextAlignment="MiddleLeft" />
+    <Item4 Ref="86" Name="crossTabDataStyle1" BorderStyle="Inset" StringFormat="Far;Center;0;None;Character;Default" TextAlignment="MiddleRight" />
+    <Item5 Ref="87" Name="crossTabTotalStyle1" BorderStyle="Inset" StringFormat="Far;Center;0;None;Character;Default" TextAlignment="MiddleRight" />
+  </StyleSheet>
+  <ComponentStorage>
+    <Item1 Ref="8" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource1" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTEiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJTdG9yZWRQcm9jUXVlcnkiIE5hbWU9InJwdF9XYXJlaG91c2VXaXNlQmFsZVRyYWNraW5nUmVwb3J0Ij48UGFyYW1ldGVyIE5hbWU9IkBmcm9tRGF0ZSIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uRGF0ZVRpbWUpKD9mcm9tRGF0ZSk8L1BhcmFtZXRlcj48UGFyYW1ldGVyIE5hbWU9IkB0b0RhdGUiIFR5cGU9IkRldkV4cHJlc3MuRGF0YUFjY2Vzcy5FeHByZXNzaW9uIj4oU3lzdGVtLkRhdGVUaW1lKSg/dG9EYXRlKTwvUGFyYW1ldGVyPjxQYXJhbWV0ZXIgTmFtZT0iQHdhcmVob3VzZSIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uU3RyaW5nKShKT0lOKD93YXJlaG91c2UpKTwvUGFyYW1ldGVyPjxQcm9jTmFtZT5ycHRfV2FyZWhvdXNlV2lzZUJhbGVUcmFja2luZ1JlcG9ydDwvUHJvY05hbWU+PC9RdWVyeT48UmVzdWx0U2NoZW1hPjxEYXRhU2V0IE5hbWU9InNxbERhdGFTb3VyY2UxIj48VmlldyBOYW1lPSJycHRfV2FyZWhvdXNlV2lzZUJhbGVUcmFja2luZ1JlcG9ydCI+PEZpZWxkIE5hbWU9IlB1cmNoYXNlQ2VudGVyIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlB1cmNoYXNlZEJhbGVzIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iRGlzcGF0Y2hGcm9tIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlB1cmNoYXNlRGF0ZSIgVHlwZT0iRGF0ZVRpbWUiIC8+PEZpZWxkIE5hbWU9IldhcmVob3VzZU5hbWUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iRGlzcGF0Y2hCYWxlcyIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IlZhcmlhbmNlIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iR1RORGF0ZSIgVHlwZT0iRGF0ZVRpbWUiIC8+PC9WaWV3PjwvRGF0YVNldD48L1Jlc3VsdFNjaGVtYT48Q29ubmVjdGlvbk9wdGlvbnMgQ2xvc2VDb25uZWN0aW9uPSJ0cnVlIiAvPjwvU3FsRGF0YVNvdXJjZT4=" />
+    <Item2 Ref="88" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource2" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTIiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJDdXN0b21TcWxRdWVyeSIgTmFtZT0iUXVlcnkiPjxTcWw+U0VMRUNUIE5hbWUsd2guV2FyZUhvdXNlSWQgRlJPTSBXYXJlSG91c2VzIHdoIFdIRVJFIHdoLklzRGVsZXRlZCA9IDAgQU5EIHdoLklzQWN0aXZlID0gMTwvU3FsPjwvUXVlcnk+PFJlc3VsdFNjaGVtYT48RGF0YVNldCBOYW1lPSJzcWxEYXRhU291cmNlMiI+PFZpZXcgTmFtZT0iUXVlcnkiPjxGaWVsZCBOYW1lPSJOYW1lIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IldhcmVIb3VzZUlkIiBUeXBlPSJJbnQzMiIgLz48L1ZpZXc+PC9EYXRhU2V0PjwvUmVzdWx0U2NoZW1hPjxDb25uZWN0aW9uT3B0aW9ucyBDbG9zZUNvbm5lY3Rpb249InRydWUiIC8+PC9TcWxEYXRhU291cmNlPg==" />
+  </ComponentStorage>
+  <ObjectStorage>
+    <Item1 ObjectType="DevExpress.XtraReports.Serialization.ObjectStorageInfo, DevExpress.XtraReports.v20.2" Ref="1" Content="System.DateTime" Type="System.Type" />
+    <Item2 Ref="4" ObjectType="DevExpress.XtraReports.Parameters.DynamicListLookUpSettings, DevExpress.Printing.v20.2.Core" DataSource="#Ref-88" DataMember="Query" ValueMember="Name" DisplayMember="Name" />
+  </ObjectStorage>
+</XtraReportsLayoutSerializer>

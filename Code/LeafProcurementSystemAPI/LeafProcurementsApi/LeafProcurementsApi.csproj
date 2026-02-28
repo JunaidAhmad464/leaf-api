@@ -1,0 +1,341 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+    <UserSecretsId>25b00136-c05f-4ec1-bd47-84c62905afc8</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Reports\BaleInformationReport.repx" />
+    <None Remove="Reports\BaleWiseIssueReport.repx" />
+    <None Remove="Reports\BaleWithoutCardIssueReport.repx" />
+    <None Remove="Reports\DateWiseGTNReport.repx" />
+    <None Remove="Reports\DepotEncashmentWisePaymentReport.repx" />
+    <None Remove="Reports\DepotWiseBalesTrackingReport.repx" />
+    <None Remove="Reports\DepotWisePurchaseReport.repx" />
+    <None Remove="Reports\DepotWiseUnpaidVoucherReport.repx" />
+    <None Remove="Reports\DetailsOfTobaccoEncashmentReport.repx" />
+    <None Remove="Reports\DetailsOnUncashedVoucherReport.repx" />
+    <None Remove="Reports\ExportVouchersReport.repx" />
+    <None Remove="Reports\GeneralExportVouchersReport.repx" />
+    <None Remove="Reports\GLT001Report.repx" />
+    <None Remove="Reports\GLTWeightVarianceReport.repx" />
+    <None Remove="Reports\GoodTransferNoteReport.repx" />
+    <None Remove="Reports\GradeWisePurchaseOfficialReport.repx" />
+    <None Remove="Reports\GradeWisePurchaseReport.repx" />
+    <None Remove="Reports\GrowerWisePaymentReport.repx" />
+    <None Remove="Reports\GrowerWisePurchaseReport.repx" />
+    <None Remove="Reports\GrowerWiseReport.repx" />
+    <None Remove="Reports\NewStockGodownReport.repx" />
+    <None Remove="Reports\OperationManagerReport.repx" />
+    <None Remove="Reports\PaymentVerificationReport.repx" />
+    <None Remove="Reports\PrizedLeafDispatchReport.repx" />
+    <None Remove="Reports\PrizedLeafReceiptStatementReport.repx" />
+    <None Remove="Reports\ProcessOrderAnalysisReport.repx" />
+    <None Remove="Reports\SampleReWeightmentReport.repx" />
+    <None Remove="Reports\StockAtGodownByReclassifiedGradeReport.repx" />
+    <None Remove="Reports\SummaryOfGreenLeafStockReport.repx" />
+    <None Remove="Reports\SummaryOfGTNsAuditedInWarehouseReport.repx" />
+    <None Remove="Reports\TestReport.repx" />
+    <None Remove="Reports\UserAuthHistoryReport.repx" />
+    <None Remove="Reports\VerificationResultReport.repx" />
+    <None Remove="Reports\VoucherInquiryReport.repx" />
+    <None Remove="Reports\WarehouseWiseAuditStockReport.repx" />
+    <None Remove="Reports\WarehouseWiseBalesTrackingReport.repx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Reports\BaleInformationReport.repx" />
+    <EmbeddedResource Include="Reports\BaleWiseIssueReport.repx" />
+    <EmbeddedResource Include="Reports\BaleWithoutCardIssueReport.repx" />
+    <EmbeddedResource Include="Reports\DateWiseGTNReport.repx" />
+    <EmbeddedResource Include="Reports\DepotEncashmentWisePaymentReport.repx" />
+    <EmbeddedResource Include="Reports\DepotWiseBalesTrackingReport.repx" />
+    <EmbeddedResource Include="Reports\DepotWisePurchaseReport.repx" />
+    <EmbeddedResource Include="Reports\DepotWiseUnpaidVoucherReport.repx" />
+    <EmbeddedResource Include="Reports\DetailsOfTobaccoEncashmentReport.repx" />
+    <EmbeddedResource Include="Reports\DetailsOnUncashedVoucherReport.repx" />
+    <EmbeddedResource Include="Reports\ExportVouchersReport.repx" />
+    <EmbeddedResource Include="Reports\GeneralExportVouchersReport.repx" />
+    <EmbeddedResource Include="Reports\GLT001Report.repx" />
+    <EmbeddedResource Include="Reports\GLTWeightVarianceReport.repx" />
+    <EmbeddedResource Include="Reports\GoodTransferNoteReport.repx" />
+    <EmbeddedResource Include="Reports\GradeWisePurchaseOfficialReport.repx" />
+    <EmbeddedResource Include="Reports\GradeWisePurchaseReport.repx" />
+    <EmbeddedResource Include="Reports\GrowerWisePaymentReport.repx" />
+    <EmbeddedResource Include="Reports\GrowerWisePurchaseReport.repx" />
+    <EmbeddedResource Include="Reports\GrowerWiseReport.repx" />
+    <EmbeddedResource Include="Reports\NewStockGodownReport.repx" />
+    <EmbeddedResource Include="Reports\OperationManagerReport.repx" />
+    <EmbeddedResource Include="Reports\PaymentVerificationReport.repx" />
+    <EmbeddedResource Include="Reports\PrizedLeafDispatchReport.repx" />
+    <EmbeddedResource Include="Reports\PrizedLeafReceiptStatementReport.repx" />
+    <EmbeddedResource Include="Reports\ProcessOrderAnalysisReport.repx" />
+    <EmbeddedResource Include="Reports\SampleReWeightmentReport.repx" />
+    <EmbeddedResource Include="Reports\StockAtGodownByReclassifiedGradeReport.repx" />
+    <EmbeddedResource Include="Reports\SummaryOfGreenLeafStockReport.repx" />
+    <EmbeddedResource Include="Reports\SummaryOfGTNsAuditedInWarehouseReport.repx" />
+    <EmbeddedResource Include="Reports\TestReport.repx" />
+    <EmbeddedResource Include="Reports\UserAuthHistoryReport.repx" />
+    <EmbeddedResource Include="Reports\VerificationResultReport.repx" />
+    <EmbeddedResource Include="Reports\VoucherInquiryReport.repx" />
+    <EmbeddedResource Include="Reports\WarehouseWiseAuditStockReport.repx" />
+    <EmbeddedResource Include="Reports\WarehouseWiseBalesTrackingReport.repx" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="DevExpress.AspNetCore.Reporting" Version="19.2.7" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="3.1.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="3.1.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.1.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LPS_Context\LPS_Context.csproj" />
+    <ProjectReference Include="..\LPS_DataModels\LPS_DataModels.csproj" />
+    <ProjectReference Include="..\LPS_Dtos\LPS_Dtos.csproj" />
+    <ProjectReference Include="..\LPS_Services\LPS_Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\LocationSignatures\" />
+    <Folder Include="wwwroot\SignatoryImages\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Reports\BaleInformationReport.cs">
+      <DependentUpon>BaleInformationReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\BaleInformationReport.Designer.cs">
+      <DependentUpon>BaleInformationReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\BaleWiseIssueReport.cs">
+      <DependentUpon>BaleWiseIssueReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\BaleWiseIssueReport.Designer.cs">
+      <DependentUpon>BaleWiseIssueReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\BaleWithoutCardIssueReport.cs">
+      <DependentUpon>BaleWithoutCardIssueReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\BaleWithoutCardIssueReport.Designer.cs">
+      <DependentUpon>BaleWithoutCardIssueReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DateWiseGTNReport.cs">
+      <DependentUpon>DateWiseGTNReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DateWiseGTNReport.Designer.cs">
+      <DependentUpon>DateWiseGTNReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotEncashmentWisePaymentReport.cs">
+      <DependentUpon>DepotEncashmentWisePaymentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotEncashmentWisePaymentReport.Designer.cs">
+      <DependentUpon>DepotEncashmentWisePaymentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotWiseBalesTrackingReport.cs">
+      <DependentUpon>DepotWiseBalesTrackingReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotWiseBalesTrackingReport.Designer.cs">
+      <DependentUpon>DepotWiseBalesTrackingReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotWisePurchaseReport.cs">
+      <DependentUpon>DepotWisePurchaseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotWisePurchaseReport.Designer.cs">
+      <DependentUpon>DepotWisePurchaseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotWiseUnpaidVoucherReport.cs">
+      <DependentUpon>DepotWiseUnpaidVoucherReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DepotWiseUnpaidVoucherReport.Designer.cs">
+      <DependentUpon>DepotWiseUnpaidVoucherReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DetailsOfTobaccoEncashmentReport.cs">
+      <DependentUpon>DetailsOfTobaccoEncashmentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DetailsOfTobaccoEncashmentReport.Designer.cs">
+      <DependentUpon>DetailsOfTobaccoEncashmentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DetailsOnUncashedVoucherReport.cs">
+      <DependentUpon>DetailsOnUncashedVoucherReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\DetailsOnUncashedVoucherReport.Designer.cs">
+      <DependentUpon>DetailsOnUncashedVoucherReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\ExportVouchersReport.cs">
+      <DependentUpon>ExportVouchersReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\ExportVouchersReport.Designer.cs">
+      <DependentUpon>ExportVouchersReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GeneralExportVouchersReport.cs">
+      <DependentUpon>GeneralExportVouchersReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GeneralExportVouchersReport.Designer.cs">
+      <DependentUpon>GeneralExportVouchersReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GLT001Report.cs">
+      <DependentUpon>GLT001Report.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GLT001Report.Designer.cs">
+      <DependentUpon>GLT001Report.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GLTWeightVarianceReport.cs">
+      <DependentUpon>GLTWeightVarianceReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GLTWeightVarianceReport.Designer.cs">
+      <DependentUpon>GLTWeightVarianceReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GoodTransferNoteReport.cs">
+      <DependentUpon>GoodTransferNoteReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GoodTransferNoteReport.Designer.cs">
+      <DependentUpon>GoodTransferNoteReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GradeWisePurchaseOfficialReport.cs">
+      <DependentUpon>GradeWisePurchaseOfficialReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GradeWisePurchaseOfficialReport.Designer.cs">
+      <DependentUpon>GradeWisePurchaseOfficialReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GradeWisePurchaseReport.cs">
+      <DependentUpon>GradeWisePurchaseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GradeWisePurchaseReport.Designer.cs">
+      <DependentUpon>GradeWisePurchaseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GrowerWisePaymentReport.cs">
+      <DependentUpon>GrowerWisePaymentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GrowerWisePaymentReport.Designer.cs">
+      <DependentUpon>GrowerWisePaymentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GrowerWisePurchaseReport.cs">
+      <DependentUpon>GrowerWisePurchaseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GrowerWisePurchaseReport.Designer.cs">
+      <DependentUpon>GrowerWisePurchaseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GrowerWiseReport.cs">
+      <DependentUpon>GrowerWiseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\GrowerWiseReport.Designer.cs">
+      <DependentUpon>GrowerWiseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\NewStockGodownReport.cs">
+      <DependentUpon>NewStockGodownReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\NewStockGodownReport.Designer.cs">
+      <DependentUpon>NewStockGodownReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\OperationManagerReport.cs">
+      <DependentUpon>OperationManagerReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\OperationManagerReport.Designer.cs">
+      <DependentUpon>OperationManagerReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\PaymentVerificationReport.cs">
+      <DependentUpon>PaymentVerificationReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\PaymentVerificationReport.Designer.cs">
+      <DependentUpon>PaymentVerificationReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\PrizedLeafDispatchReport.cs">
+      <DependentUpon>PrizedLeafDispatchReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\PrizedLeafDispatchReport.Designer.cs">
+      <DependentUpon>PrizedLeafDispatchReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\PrizedLeafReceiptStatementReport.cs">
+      <DependentUpon>PrizedLeafReceiptStatementReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\PrizedLeafReceiptStatementReport.Designer.cs">
+      <DependentUpon>PrizedLeafReceiptStatementReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\ProcessOrderAnalysisReport.cs">
+      <DependentUpon>ProcessOrderAnalysisReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\ProcessOrderAnalysisReport.Designer.cs">
+      <DependentUpon>ProcessOrderAnalysisReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\SampleReWeightmentReport.cs">
+      <DependentUpon>SampleReWeightmentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\SampleReWeightmentReport.Designer.cs">
+      <DependentUpon>SampleReWeightmentReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\StockAtGodownByReclassifiedGradeReport.cs">
+      <DependentUpon>StockAtGodownByReclassifiedGradeReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\StockAtGodownByReclassifiedGradeReport.Designer.cs">
+      <DependentUpon>StockAtGodownByReclassifiedGradeReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\SummaryOfGreenLeafStockReport.cs">
+      <DependentUpon>SummaryOfGreenLeafStockReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\SummaryOfGreenLeafStockReport.Designer.cs">
+      <DependentUpon>SummaryOfGreenLeafStockReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\SummaryOfGTNsAuditedInWarehouseReport.cs">
+      <DependentUpon>SummaryOfGTNsAuditedInWarehouseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\SummaryOfGTNsAuditedInWarehouseReport.Designer.cs">
+      <DependentUpon>SummaryOfGTNsAuditedInWarehouseReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\TestReport.cs">
+      <DependentUpon>TestReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\TestReport.Designer.cs">
+      <DependentUpon>TestReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\UserAuthHistoryReport.cs">
+      <DependentUpon>UserAuthHistoryReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\UserAuthHistoryReport.Designer.cs">
+      <DependentUpon>UserAuthHistoryReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VerificationResultReport.cs">
+      <DependentUpon>VerificationResultReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VerificationResultReport.Designer.cs">
+      <DependentUpon>VerificationResultReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VoucherInquiryReport.cs">
+      <DependentUpon>VoucherInquiryReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\VoucherInquiryReport.Designer.cs">
+      <DependentUpon>VoucherInquiryReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\WarehouseWiseAuditStockReport.cs">
+      <DependentUpon>WarehouseWiseAuditStockReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\WarehouseWiseAuditStockReport.Designer.cs">
+      <DependentUpon>WarehouseWiseAuditStockReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\WarehouseWiseBalesTrackingReport.cs">
+      <DependentUpon>WarehouseWiseBalesTrackingReport.repx</DependentUpon>
+    </Compile>
+    <Compile Update="Reports\WarehouseWiseBalesTrackingReport.Designer.cs">
+      <DependentUpon>WarehouseWiseBalesTrackingReport.repx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+
+</Project>

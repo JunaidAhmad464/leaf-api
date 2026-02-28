@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="Globals">
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netcoreapp3.1</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Migrations\20210319115417_dayopen_table_added.cs" />
+    <Compile Remove="Migrations\20210319115417_dayopen_table_added.Designer.cs" />
+    <Compile Remove="Migrations\20210407104101_gtn_table_isgrncreated_colomn.cs" />
+    <Compile Remove="Migrations\20210407104101_gtn_table_isgrncreated_colomn.Designer.cs" />
+    <Compile Remove="Migrations\20210426073837_update2_paymentvoucher.cs" />
+    <Compile Remove="Migrations\20210426073837_update2_paymentvoucher.Designer.cs" />
+    <Compile Remove="Migrations\20220602054741_AddDriverTable.cs" />
+    <Compile Remove="Migrations\20220602054741_AddDriverTable.Designer.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="3.1.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="3.1.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="3.1.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LPS_DataModels\LPS_DataModels.csproj" />
+  </ItemGroup>
+
+</Project>

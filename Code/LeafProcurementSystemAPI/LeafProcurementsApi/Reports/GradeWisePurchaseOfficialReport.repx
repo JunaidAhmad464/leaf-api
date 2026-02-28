@@ -1,0 +1,484 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XtraReportsLayoutSerializer SerializerVersion="20.2.3.0" Ref="0" ControlType="DevExpress.XtraReports.UI.XtraReport, DevExpress.XtraReports.v20.2, Version=20.2.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Name="GradeWisePurchaseOfficialReport" Landscape="true" Margins="12, 11, 0, 15" PageWidth="1100" PageHeight="850" Version="20.2">
+  <Parameters>
+    <Item1 Ref="2" Visible="false" Description="Qoutient" ValueInfo="0" Name="qoutient" Type="#Ref-1" />
+    <Item2 Ref="4" Description="Date" ValueInfo="1753-01-01" Name="toDate" Type="#Ref-3">
+      <ExpressionBindings>
+        <Item1 Ref="5" PropertyName="Value" Expression="LocalDateTimeNow()" />
+      </ExpressionBindings>
+    </Item2>
+    <Item3 Ref="6" Visible="false" Description="LocationId" ValueInfo="0" Name="locationId" Type="#Ref-1" />
+    <Item4 Ref="8" Description="Depot" ValueSourceSettings="#Ref-7" MultiValue="true" Name="Depot" Type="#Ref-1" />
+    <Item5 Ref="11" Description="Grade Type" ValueSourceSettings="#Ref-9" Name="gradeType" />
+    <Item6 Ref="13" Description="Grower Code" ValueSourceSettings="#Ref-12" MultiValue="true" Name="GrowerCode" />
+  </Parameters>
+  <Bands>
+    <Item1 Ref="14" ControlType="TopMarginBand" Name="topMarginBand1" HeightF="0.166676834" />
+    <Item2 Ref="15" ControlType="DetailBand" Name="detailBand1" Expanded="false" HeightF="25.3333282" />
+    <Item3 Ref="16" ControlType="BottomMarginBand" Name="bottomMarginBand1" HeightF="14.666646" />
+    <Item4 Ref="18" ControlType="DetailReportBand" Name="DetailReport" Level="0" DataMember="rpt_GradeWisePurchase_ReportCodeLeaf002" DataSource="#Ref-17">
+      <Bands>
+        <Item1 Ref="19" ControlType="DetailBand" Name="Detail" HeightF="25">
+          <Controls>
+            <Item1 Ref="20" ControlType="XRTable" Name="table2" SizeF="1076.99976,25" LocationFloat="0.000247955322,0" Padding="2,2,0,0,96">
+              <Rows>
+                <Item1 Ref="21" ControlType="XRTableRow" Name="tableRow3" Weight="1">
+                  <Cells>
+                    <Item1 Ref="22" ControlType="XRTableCell" Name="tableCell15" Weight="1.3333332061767549" Multiline="true" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="23" EventName="BeforePrint" PropertyName="Text" Expression="[GradeName]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="24" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="25" ControlType="XRTableCell" Name="tableCell16" Weight="0.79166717529296871" TextFormatString="{0:#,##0;(#,##0)}" Multiline="true" Text="tableCell16" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="26" EventName="BeforePrint" PropertyName="Text" Expression="[Bales]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="27" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="28" ControlType="XRTableCell" Name="tableCell17" Weight="0.75708251953125" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell17" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="29" EventName="BeforePrint" PropertyName="Text" Expression="[KGs]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="30" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item3>
+                    <Item4 Ref="31" ControlType="XRTableCell" Name="tableCell19" Weight="1.0162484844116648" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell19" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="32" EventName="BeforePrint" PropertyName="Text" Expression="[Amount]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="33" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item4>
+                    <Item5 Ref="34" ControlType="XRTableCell" Name="tableCell18" Weight="1.0491674920664194" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell18" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="35" EventName="BeforePrint" PropertyName="Text" Expression="[Average]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="36" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item5>
+                    <Item6 Ref="37" ControlType="XRTableCell" Name="tableCell20" Weight="1.0908340586622589" TextFormatString="{0}%" Multiline="true" Text="tableCell20" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="38" EventName="BeforePrint" PropertyName="Text" Expression="Iif((([Amount] / Sum(IsNull([Amount],0)))*100) &gt; 0,Round(([Amount] / Sum(IsNull([Amount],0)))*100, 2) , 0)&#xA;&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="39" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item6>
+                    <Item7 Ref="40" ControlType="XRTableCell" Name="tableCell21" Weight="0.95500061821019566" TextFormatString="{0:#,##0;(#,##0)}" Multiline="true" Text="tableCell21" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="41" EventName="BeforePrint" PropertyName="Text" Expression="[tBales]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="42" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item7>
+                    <Item8 Ref="43" ControlType="XRTableCell" Name="tableCell22" Weight="0.98166687903464434" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell22" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="44" EventName="BeforePrint" PropertyName="Text" Expression="[tKGs]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="45" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item8>
+                    <Item9 Ref="46" ControlType="XRTableCell" Name="tableCell23" Weight="1.0033319189573873" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell23" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="47" EventName="BeforePrint" PropertyName="Text" Expression="[tAmount]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="48" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item9>
+                    <Item10 Ref="49" ControlType="XRTableCell" Name="tableCell24" Weight="0.94000061761459852" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell24" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="50" EventName="BeforePrint" PropertyName="Text" Expression="[tAverage]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="51" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item10>
+                    <Item11 Ref="52" ControlType="XRTableCell" Name="tableCell25" Weight="0.821666769915026" TextFormatString="{0}%" Multiline="true" Text="tableCell25" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="53" EventName="BeforePrint" PropertyName="Text" Expression="Iif((([tAmount] / Sum(IsNull([tAmount],0)))*100) &gt; 0,&#xA;Round(([tAmount] / Sum(IsNull([tAmount],0)))*100, 2) &#xA;, 0)&#xA;&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="54" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item11>
+                  </Cells>
+                </Item1>
+              </Rows>
+            </Item1>
+          </Controls>
+        </Item1>
+        <Item2 Ref="55" ControlType="GroupHeaderBand" Name="GroupHeader2" HeightF="76.5000153">
+          <Controls>
+            <Item1 Ref="56" ControlType="XRTable" Name="table1" SizeF="1076.99988,76.5000153" LocationFloat="0.000101725258,0" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" ForeColor="White" BackColor="Black" Padding="2,2,0,0,96" BorderColor="LightGray" Borders="All">
+              <Rows>
+                <Item1 Ref="57" ControlType="XRTableRow" Name="tableRow1" Weight="1">
+                  <Cells>
+                    <Item1 Ref="58" ControlType="XRTableCell" Name="tableCell1" Weight="0.5323648296935769" Multiline="true" TextAlignment="MiddleCenter">
+                      <StylePriority Ref="59" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="60" ControlType="XRTableCell" Name="tableCell2" Weight="1.8645971084686603" Multiline="true" Text="Today" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="61" UseFont="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="62" ControlType="XRTableCell" Name="tableCell3" Weight="1.8593127193370282" Multiline="true" Text="ToDate&#xD;&#xA;" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="63" UseFont="false" UseTextAlignment="false" />
+                    </Item3>
+                  </Cells>
+                </Item1>
+                <Item2 Ref="64" ControlType="XRTableRow" Name="tableRow2" Weight="1">
+                  <Cells>
+                    <Item1 Ref="65" ControlType="XRTableCell" Name="tableCell4" Weight="0.5323648296935769" Multiline="true" Text="Purchase Grades" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="66" UseFont="false" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="67" ControlType="XRTableCell" Name="tableCell5" Weight="0.31373860685037924" Multiline="true" Text="Bales" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="68" UseFont="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="69" ControlType="XRTableCell" Name="tableCell8" Weight="0.30003266397407757" Multiline="true" Text="KGs" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="70" UseFont="false" UseTextAlignment="false" />
+                    </Item3>
+                    <Item4 Ref="71" ControlType="XRTableCell" Name="tableCell9" Weight="0.40274074874559568" Multiline="true" Text="Amount" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="72" UseFont="false" UseTextAlignment="false" />
+                    </Item4>
+                    <Item5 Ref="73" ControlType="XRTableCell" Name="tableCell7" Weight="0.4157863486112009" Multiline="true" Text="Average" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="74" UseFont="false" UseTextAlignment="false" />
+                    </Item5>
+                    <Item6 Ref="75" ControlType="XRTableCell" Name="tableCell10" Weight="0.43229874028740684" Multiline="true" Text="Percentage" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="76" UseFont="false" UseTextAlignment="false" />
+                    </Item6>
+                    <Item7 Ref="77" ControlType="XRTableCell" Name="tableCell6" Weight="0.37846766188649172" Multiline="true" Text="Bales" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="78" UseFont="false" UseTextAlignment="false" />
+                    </Item7>
+                    <Item8 Ref="79" ControlType="XRTableCell" Name="tableCell12" Weight="0.38903601667217291" Multiline="true" Text="KGs" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="80" UseFont="false" UseTextAlignment="false" />
+                    </Item8>
+                    <Item9 Ref="81" ControlType="XRTableCell" Name="tableCell11" Weight="0.39762165725074028" Multiline="true" Text="Amount" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="82" UseFont="false" UseTextAlignment="false" />
+                    </Item9>
+                    <Item10 Ref="83" ControlType="XRTableCell" Name="tableCell13" Weight="0.37252340273072748" Multiline="true" Text="Average" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="84" UseFont="false" UseTextAlignment="false" />
+                    </Item10>
+                    <Item11 Ref="85" ControlType="XRTableCell" Name="tableCell14" Weight="0.3216639807968959" Multiline="true" Text="Percentage" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="86" UseFont="false" UseTextAlignment="false" />
+                    </Item11>
+                  </Cells>
+                </Item2>
+              </Rows>
+              <StylePriority Ref="87" UseFont="false" UseForeColor="false" UseBackColor="false" UseBorderColor="false" UseBorders="false" />
+            </Item1>
+          </Controls>
+        </Item2>
+        <Item3 Ref="88" ControlType="GroupFooterBand" Name="GroupFooter3" HeightF="25.8333321">
+          <Controls>
+            <Item1 Ref="89" ControlType="XRTable" Name="table3" SizeF="1077,25.8333321" LocationFloat="0,0" Padding="2,2,0,0,96">
+              <Rows>
+                <Item1 Ref="90" ControlType="XRTableRow" Name="tableRow4" Weight="1">
+                  <Cells>
+                    <Item1 Ref="91" ControlType="XRTableCell" Name="tableCell26" Weight="0.5892704307990726" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <StylePriority Ref="92" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="93" ControlType="XRTableCell" Name="tableCell36" Weight="0.34987969769585126" TextFormatString="{0:#,##0;(#,##0)}" Multiline="true" Text="tableCell36" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="94" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([Bales],0))" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="95" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="96" ControlType="XRTableCell" Name="tableCell35" Weight="0.33459493302394194" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell35" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="97" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([KGs],0))" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="98" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item3>
+                    <Item4 Ref="99" ControlType="XRTableCell" Name="tableCell27" Weight="0.4491340052966728" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell27" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="100" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([Amount],0))" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="101" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item4>
+                    <Item5 Ref="102" ControlType="XRTableCell" Name="tableCell28" Weight="0.46810262875266984" TextFormatString="{0:#,#}" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="103" EventName="BeforePrint" PropertyName="Text" Expression="Iif(((Sum([Amount]))/(Sum([KGs]))&gt;0),(Round((Sum([Amount]))/(Sum([KGs])), 2))&#xA;, '')&#xA;&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="104" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item5>
+                    <Item6 Ref="105" ControlType="XRTableCell" Name="tableCell29" Weight="0.48209690727792065" TextFormatString="{0}%" Multiline="true" Text="tableCell29" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="106" EventName="BeforePrint" PropertyName="Text" Expression="Iif(Sum(Round(([Amount] / Sum(IsNull([Amount],0))) * 100, 2)) &gt; 0,&#xA;Sum(Round(([Amount] / Sum(IsNull([Amount],0))) * 100, 2))&#xA; ,0)&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="107" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item6>
+                    <Item7 Ref="108" ControlType="XRTableCell" Name="tableCell30" Weight="0.42206504083782448" TextFormatString="{0:#,##0;(#,##0)}" Multiline="true" Text="tableCell30" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="109" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([tBales],0))" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="110" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item7>
+                    <Item8 Ref="111" ControlType="XRTableCell" Name="tableCell31" Weight="0.43385105821938236" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell31" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="112" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([tKGs],0))" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="113" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item8>
+                    <Item9 Ref="114" ControlType="XRTableCell" Name="tableCell32" Weight="0.44342513910656894" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell32" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="115" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([tAmount],0))" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="116" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item9>
+                    <Item10 Ref="117" ControlType="XRTableCell" Name="tableCell33" Weight="0.41543598082032274" TextFormatString="{0:#,#}" Multiline="true" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="118" EventName="BeforePrint" PropertyName="Text" Expression="Iif(((Sum([tAmount]))/(Sum([tKGs]))&gt;0),(Round((Sum([tAmount]))/(Sum([tKGs])), 2))&#xA;, '')" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="119" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item10>
+                    <Item11 Ref="120" ControlType="XRTableCell" Name="tableCell34" Weight="0.35871825433133209" TextFormatString="{0}%" Multiline="true" Text="tableCell34" TextAlignment="MiddleCenter" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="121" EventName="BeforePrint" PropertyName="Text" Expression="Iif(Sum(([tAmount] / Sum(IsNull([tAmount],0)) * 100)) &gt; 0, &#xA;Round(Sum(Round(([tAmount] / Sum(IsNull([tAmount],0))) * 100, 2))&#xA;, 2) ,0)&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="122" UseFont="false" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item11>
+                  </Cells>
+                </Item1>
+              </Rows>
+            </Item1>
+          </Controls>
+        </Item3>
+        <Item4 Ref="123" ControlType="GroupFooterBand" Name="GroupFooter1" Level="1" HeightF="275.833344">
+          <Controls>
+            <Item1 Ref="124" ControlType="XRLabel" Name="label21" Multiline="true" Text="Net Purchased" TextAlignment="MiddleLeft" SizeF="155,23" LocationFloat="9.999943,233.666687" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="125" UseFont="false" UseTextAlignment="false" />
+            </Item1>
+            <Item2 Ref="126" ControlType="XRLabel" Name="label22" Multiline="true" Text="Cancelled" TextAlignment="MiddleLeft" SizeF="154.999985,23" LocationFloat="9.999955,200" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="127" UseFont="false" UseTextAlignment="false" />
+            </Item2>
+            <Item3 Ref="128" ControlType="XRLabel" Name="label23" Multiline="true" Text="RBC:" TextAlignment="MiddleLeft" SizeF="154.999985,23.0000076" LocationFloat="9.999988,95.166626" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="129" UseFont="false" UseTextAlignment="false" />
+            </Item3>
+            <Item4 Ref="130" ControlType="XRLabel" Name="label24" Multiline="true" Text="RBG: " TextAlignment="MiddleLeft" SizeF="154.999969,23.0000038" LocationFloat="10,60.49998" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="131" UseFont="false" UseTextAlignment="false" />
+            </Item4>
+            <Item5 Ref="132" ControlType="XRLabel" Name="label25" Multiline="true" Text="Total Bales Reg.:" TextAlignment="MiddleLeft" SizeF="155,23.0000019" LocationFloat="9.999974,23.333334" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="133" UseFont="false" UseTextAlignment="false" />
+            </Item5>
+            <Item6 Ref="134" ControlType="XRLabel" Name="label26" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999985,23.333334" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="135" EventName="BeforePrint" PropertyName="Text" Expression="Sum(IsNull([tBales],0))&#xA;" />
+              </ExpressionBindings>
+              <StylePriority Ref="136" UseTextAlignment="false" />
+            </Item6>
+            <Item7 Ref="137" ControlType="XRLabel" Name="label27" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999985,95.166626" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="138" EventName="BeforePrint" PropertyName="Text" Expression="[TotalRBC]" />
+              </ExpressionBindings>
+              <StylePriority Ref="139" UseTextAlignment="false" />
+            </Item7>
+            <Item8 Ref="140" ControlType="XRLabel" Name="label28" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999924,200" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="141" EventName="BeforePrint" PropertyName="Text" Expression="[TotalCancelled]" />
+              </ExpressionBindings>
+              <StylePriority Ref="142" UseTextAlignment="false" />
+            </Item8>
+            <Item9 Ref="143" ControlType="XRLabel" Name="label29" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999924,233.666687" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="144" EventName="BeforePrint" PropertyName="Text" Expression="(Sum(IsNull([tBales],0))) - ([TotalRBG] + [TotalRBC] + [TotalCancelled])&#xA;" />
+              </ExpressionBindings>
+              <StylePriority Ref="145" UseTextAlignment="false" />
+            </Item9>
+            <Item10 Ref="146" ControlType="XRLabel" Name="label30" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999985,60.49998" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="147" EventName="BeforePrint" PropertyName="Text" Expression="[TotalRBG]" />
+              </ExpressionBindings>
+              <StylePriority Ref="148" UseTextAlignment="false" />
+            </Item10>
+            <Item11 Ref="149" ControlType="XRLabel" Name="label31" Multiline="true" Text="Today RBC:" TextAlignment="MiddleLeft" SizeF="154.999985,23.0000076" LocationFloat="9.999962,166.8333" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="150" UseFont="false" UseTextAlignment="false" />
+            </Item11>
+            <Item12 Ref="151" ControlType="XRLabel" Name="label32" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999954,166.8333" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="152" EventName="BeforePrint" PropertyName="Text" Expression="[TodayTotalRBC]" />
+              </ExpressionBindings>
+              <StylePriority Ref="153" UseTextAlignment="false" />
+            </Item12>
+            <Item13 Ref="154" ControlType="XRLabel" Name="label33" TextFormatString="{0}" Multiline="true" TextAlignment="MiddleLeft" SizeF="100,23" LocationFloat="164.999954,132.166641" Padding="2,2,0,0,100">
+              <ExpressionBindings>
+                <Item1 Ref="155" EventName="BeforePrint" PropertyName="Text" Expression="[TodayTotalRBG]" />
+              </ExpressionBindings>
+              <StylePriority Ref="156" UseTextAlignment="false" />
+            </Item13>
+            <Item14 Ref="157" ControlType="XRLabel" Name="label34" Multiline="true" Text="Today RBG: " TextAlignment="MiddleLeft" SizeF="154.999969,23.0000038" LocationFloat="9.999974,132.166641" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" Padding="2,2,0,0,100">
+              <StylePriority Ref="158" UseFont="false" UseTextAlignment="false" />
+            </Item14>
+          </Controls>
+        </Item4>
+      </Bands>
+    </Item4>
+    <Item5 Ref="160" ControlType="DetailReportBand" Name="DetailReport1" Level="1" DataMember="rpt_GradeWisePurchaseOfficial_Sub1" DataSource="#Ref-159">
+      <Bands>
+        <Item1 Ref="161" ControlType="DetailBand" Name="Detail1" HeightF="26.666666">
+          <Controls>
+            <Item1 Ref="162" ControlType="XRTable" Name="table5" SizeF="1076.99976,25" LocationFloat="0.000244140625,0" Padding="2,2,0,0,96">
+              <Rows>
+                <Item1 Ref="163" ControlType="XRTableRow" Name="tableRow7" Weight="1">
+                  <Cells>
+                    <Item1 Ref="164" ControlType="XRTableCell" Name="tableCell51" Weight="1.3333332061767549" Multiline="true" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="165" EventName="BeforePrint" PropertyName="Text" Expression="[GradeName]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="166" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="167" ControlType="XRTableCell" Name="tableCell52" Weight="0.79166717529296871" TextFormatString="{0:#,##0;(#,##0)}" Multiline="true" Text="tableCell16" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="168" EventName="BeforePrint" PropertyName="Text" Expression="[Bales]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="169" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="170" ControlType="XRTableCell" Name="tableCell53" Weight="0.75708251953125" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell17" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="171" EventName="BeforePrint" PropertyName="Text" Expression="[KGs]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="172" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item3>
+                    <Item4 Ref="173" ControlType="XRTableCell" Name="tableCell54" Weight="1.0162484844116648" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell19" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="174" EventName="BeforePrint" PropertyName="Text" Expression="[Amount]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="175" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item4>
+                    <Item5 Ref="176" ControlType="XRTableCell" Name="tableCell55" Weight="1.0491674920664194" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell18" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="177" EventName="BeforePrint" PropertyName="Text" Expression="[Average]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="178" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item5>
+                    <Item6 Ref="179" ControlType="XRTableCell" Name="tableCell56" Weight="1.0908340586622589" TextFormatString="{0}%" Multiline="true" Text="tableCell20" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="180" EventName="BeforePrint" PropertyName="Text" Expression="Iif((([Amount] / Sum(IsNull([Amount],0)))*100) &gt; 0,Round(([Amount] / Sum(IsNull([Amount],0)))*100, 2) , 0)&#xA;&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="181" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item6>
+                    <Item7 Ref="182" ControlType="XRTableCell" Name="tableCell57" Weight="0.95500061821019566" TextFormatString="{0:#,##0;(#,##0)}" Multiline="true" Text="tableCell21" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="183" EventName="BeforePrint" PropertyName="Text" Expression="[tBales]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="184" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item7>
+                    <Item8 Ref="185" ControlType="XRTableCell" Name="tableCell58" Weight="0.98166687903464434" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell22" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="186" EventName="BeforePrint" PropertyName="Text" Expression="[tKGs]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="187" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item8>
+                    <Item9 Ref="188" ControlType="XRTableCell" Name="tableCell59" Weight="1.0033319189573873" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell23" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="189" EventName="BeforePrint" PropertyName="Text" Expression="[tAmount]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="190" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item9>
+                    <Item10 Ref="191" ControlType="XRTableCell" Name="tableCell60" Weight="0.94000061761459852" TextFormatString="{0:#,#}" Multiline="true" Text="tableCell24" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="192" EventName="BeforePrint" PropertyName="Text" Expression="[tAverage]" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="193" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item10>
+                    <Item11 Ref="194" ControlType="XRTableCell" Name="tableCell61" Weight="0.821666769915026" TextFormatString="{0}%" Multiline="true" Text="tableCell25" TextAlignment="MiddleCenter" BorderColor="LightGray" Borders="All">
+                      <ExpressionBindings>
+                        <Item1 Ref="195" EventName="BeforePrint" PropertyName="Text" Expression="Iif((([tAmount] / Sum(IsNull([tAmount],0)))*100) &gt; 0,&#xA;Round(([tAmount] / Sum(IsNull([tAmount],0)))*100, 2) &#xA;, 0)&#xA;&#xA;" />
+                      </ExpressionBindings>
+                      <StylePriority Ref="196" UseBorderColor="false" UseBorders="false" UseTextAlignment="false" />
+                    </Item11>
+                  </Cells>
+                </Item1>
+              </Rows>
+            </Item1>
+          </Controls>
+        </Item1>
+        <Item2 Ref="197" ControlType="GroupHeaderBand" Name="GroupHeader3" Expanded="false" HeightF="76.5000153">
+          <Controls>
+            <Item1 Ref="198" ControlType="XRTable" Name="table4" SizeF="1076.99988,76.5000153" LocationFloat="0.000101725258,0" Font="Times New Roman, 10.2pt, style=Bold, charSet=0" ForeColor="White" BackColor="Black" Padding="2,2,0,0,96" BorderColor="LightGray" Borders="All">
+              <Rows>
+                <Item1 Ref="199" ControlType="XRTableRow" Name="tableRow5" Weight="1">
+                  <Cells>
+                    <Item1 Ref="200" ControlType="XRTableCell" Name="tableCell37" Weight="0.5323648296935769" Multiline="true" TextAlignment="MiddleCenter">
+                      <StylePriority Ref="201" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="202" ControlType="XRTableCell" Name="tableCell38" Weight="1.8645971084686603" Multiline="true" Text="Today" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="203" UseFont="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="204" ControlType="XRTableCell" Name="tableCell39" Weight="1.8593127193370282" Multiline="true" Text="ToDate&#xD;&#xA;" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="205" UseFont="false" UseTextAlignment="false" />
+                    </Item3>
+                  </Cells>
+                </Item1>
+                <Item2 Ref="206" ControlType="XRTableRow" Name="tableRow6" Weight="1">
+                  <Cells>
+                    <Item1 Ref="207" ControlType="XRTableCell" Name="tableCell40" Weight="0.5323648296935769" Multiline="true" Text="Purchase Grades" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="208" UseFont="false" UseTextAlignment="false" />
+                    </Item1>
+                    <Item2 Ref="209" ControlType="XRTableCell" Name="tableCell41" Weight="0.31373860685037924" Multiline="true" Text="Bales" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="210" UseFont="false" UseTextAlignment="false" />
+                    </Item2>
+                    <Item3 Ref="211" ControlType="XRTableCell" Name="tableCell42" Weight="0.30003266397407757" Multiline="true" Text="KGs" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="212" UseFont="false" UseTextAlignment="false" />
+                    </Item3>
+                    <Item4 Ref="213" ControlType="XRTableCell" Name="tableCell43" Weight="0.40274074874559568" Multiline="true" Text="Amount" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="214" UseFont="false" UseTextAlignment="false" />
+                    </Item4>
+                    <Item5 Ref="215" ControlType="XRTableCell" Name="tableCell44" Weight="0.4157863486112009" Multiline="true" Text="Average" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="216" UseFont="false" UseTextAlignment="false" />
+                    </Item5>
+                    <Item6 Ref="217" ControlType="XRTableCell" Name="tableCell45" Weight="0.43229874028740684" Multiline="true" Text="Percentage" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="218" UseFont="false" UseTextAlignment="false" />
+                    </Item6>
+                    <Item7 Ref="219" ControlType="XRTableCell" Name="tableCell46" Weight="0.37846766188649172" Multiline="true" Text="Bales" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="220" UseFont="false" UseTextAlignment="false" />
+                    </Item7>
+                    <Item8 Ref="221" ControlType="XRTableCell" Name="tableCell47" Weight="0.38903601667217291" Multiline="true" Text="KGs" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="222" UseFont="false" UseTextAlignment="false" />
+                    </Item8>
+                    <Item9 Ref="223" ControlType="XRTableCell" Name="tableCell48" Weight="0.39762165725074028" Multiline="true" Text="Amount" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="224" UseFont="false" UseTextAlignment="false" />
+                    </Item9>
+                    <Item10 Ref="225" ControlType="XRTableCell" Name="tableCell49" Weight="0.37252340273072748" Multiline="true" Text="Average" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="226" UseFont="false" UseTextAlignment="false" />
+                    </Item10>
+                    <Item11 Ref="227" ControlType="XRTableCell" Name="tableCell50" Weight="0.3216639807968959" Multiline="true" Text="Percentage" TextAlignment="MiddleCenter" Font="Trebuchet MS, 10.2pt, style=Bold, charSet=0">
+                      <StylePriority Ref="228" UseFont="false" UseTextAlignment="false" />
+                    </Item11>
+                  </Cells>
+                </Item2>
+              </Rows>
+              <StylePriority Ref="229" UseFont="false" UseForeColor="false" UseBackColor="false" UseBorderColor="false" UseBorders="false" />
+            </Item1>
+          </Controls>
+        </Item2>
+      </Bands>
+    </Item5>
+    <Item6 Ref="230" ControlType="GroupHeaderBand" Name="GroupHeader1" HeightF="177.166641">
+      <Controls>
+        <Item1 Ref="231" ControlType="XRLabel" Name="label2" Multiline="true" Text="Report Code: Leaf 002" TextAlignment="MiddleCenter" SizeF="198.333282,23" LocationFloat="862.0936,20.6666565" Font="Trebuchet MS, 13.8pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="232" UseFont="false" UseTextAlignment="false" />
+        </Item1>
+        <Item2 Ref="233" ControlType="XRLabel" Name="label4" TextFormatString="{0:MMMM d, yyyy}" RightToLeft="Yes" Multiline="true" TextAlignment="MiddleCenter" SizeF="216.833252,23.0000076" LocationFloat="101.426941,113.999992" Font="Times New Roman, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <ExpressionBindings>
+            <Item1 Ref="234" EventName="BeforePrint" PropertyName="Text" Expression="?toDate" />
+          </ExpressionBindings>
+          <StylePriority Ref="235" UseFont="false" UseTextAlignment="false" />
+        </Item2>
+        <Item3 Ref="236" ControlType="XRLabel" Name="label3" Multiline="true" Text="Today Date: " TextAlignment="MiddleCenter" SizeF="94.166626,23" LocationFloat="7.26048136,113.999992" Font="Trebuchet MS, 12pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="237" UseFont="false" UseTextAlignment="false" />
+        </Item3>
+        <Item4 Ref="238" ControlType="XRLabel" Name="label1" Multiline="true" Text="Grade Wise Purchase Report" TextAlignment="MiddleCenter" SizeF="646.6667,38.8333359" LocationFloat="213.093643,58.1666565" Font="Arial Rounded MT Bold, 19.8000011pt, charSet=0" Padding="2,2,0,0,100">
+          <StylePriority Ref="239" UseFont="false" UseTextAlignment="false" />
+        </Item4>
+      </Controls>
+    </Item6>
+  </Bands>
+  <ComponentStorage>
+    <Item1 Ref="17" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource1" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTEiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJTdG9yZWRQcm9jUXVlcnkiIE5hbWU9InJwdF9HcmFkZVdpc2VQdXJjaGFzZV9SZXBvcnRDb2RlTGVhZjAwMiI+PFBhcmFtZXRlciBOYW1lPSJAVG9kYXlEYXRlIiBUeXBlPSJEZXZFeHByZXNzLkRhdGFBY2Nlc3MuRXhwcmVzc2lvbiI+KFN5c3RlbS5EYXRlVGltZSkoP3RvRGF0ZSk8L1BhcmFtZXRlcj48UGFyYW1ldGVyIE5hbWU9IkBEZXBvdCIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uU3RyaW5nKShKT0lOKD9EZXBvdCkpPC9QYXJhbWV0ZXI+PFBhcmFtZXRlciBOYW1lPSJAR3JhZGVUeXBlIiBUeXBlPSJEZXZFeHByZXNzLkRhdGFBY2Nlc3MuRXhwcmVzc2lvbiI+KFN5c3RlbS5TdHJpbmcpKD9ncmFkZVR5cGUpPC9QYXJhbWV0ZXI+PFBhcmFtZXRlciBOYW1lPSJAR3Jvd2VyQ29kZSIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uU3RyaW5nKShKT0lOKD9Hcm93ZXJDb2RlKSk8L1BhcmFtZXRlcj48UGFyYW1ldGVyIE5hbWU9IkBxdW90aWVudCIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uSW50MzIpKD9xb3V0aWVudCk8L1BhcmFtZXRlcj48UHJvY05hbWU+cnB0X0dyYWRlV2lzZVB1cmNoYXNlX1JlcG9ydENvZGVMZWFmMDAyPC9Qcm9jTmFtZT48L1F1ZXJ5PjxSZXN1bHRTY2hlbWE+PERhdGFTZXQgTmFtZT0ic3FsRGF0YVNvdXJjZTEiPjxWaWV3IE5hbWU9InJwdF9HcmFkZVdpc2VQdXJjaGFzZV9SZXBvcnRDb2RlTGVhZjAwMiI+PEZpZWxkIE5hbWU9IkdyYWRlTmFtZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJCYWxlcyIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IktHcyIgVHlwZT0iRG91YmxlIiAvPjxGaWVsZCBOYW1lPSJBbW91bnQiIFR5cGU9IkRvdWJsZSIgLz48RmllbGQgTmFtZT0iQXZlcmFnZSIgVHlwZT0iRG91YmxlIiAvPjxGaWVsZCBOYW1lPSJ0QmFsZXMiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJ0S0dzIiBUeXBlPSJEb3VibGUiIC8+PEZpZWxkIE5hbWU9InRBbW91bnQiIFR5cGU9IkRvdWJsZSIgLz48RmllbGQgTmFtZT0idEF2ZXJhZ2UiIFR5cGU9IkRvdWJsZSIgLz48RmllbGQgTmFtZT0iTG9jYXRpb25zIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlRvdGFsUkJDIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iVG9kYXlUb3RhbFJCQyIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IlRvdGFsUkJHIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iVG9kYXlUb3RhbFJCRyIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IlRvdGFsQ2FuY2VsbGVkIiBUeXBlPSJJbnQzMiIgLz48L1ZpZXc+PC9EYXRhU2V0PjwvUmVzdWx0U2NoZW1hPjxDb25uZWN0aW9uT3B0aW9ucyBDbG9zZUNvbm5lY3Rpb249InRydWUiIC8+PC9TcWxEYXRhU291cmNlPg==" />
+    <Item2 Ref="240" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource2" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTIiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJDdXN0b21TcWxRdWVyeSIgTmFtZT0iUXVlcnkiPjxTcWw+U0VMRUNUICAqIEZST00gTG9jYXRpb25zIFdIRVJFIElzQWN0aXZlPTEgQU5EIElzRGVsZXRlZD0wPC9TcWw+PC9RdWVyeT48UmVzdWx0U2NoZW1hPjxEYXRhU2V0IE5hbWU9InNxbERhdGFTb3VyY2UyIj48VmlldyBOYW1lPSJRdWVyeSI+PEZpZWxkIE5hbWU9IkxvY2F0aW9uSWQiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJMb2NhdGlvbkNvZGUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iTmFtZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJQaG9uZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJDb250YWN0UGVyc29uIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkFkZHJlc3MiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iQ3JlYXRlZEJ5IiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iVXBkYXRlZEJ5IiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iQ3JlYXRlZE9uIiBUeXBlPSJEYXRlVGltZSIgLz48RmllbGQgTmFtZT0iVXBkYXRlZE9uIiBUeXBlPSJEYXRlVGltZSIgLz48RmllbGQgTmFtZT0iSXNEZWxldGVkIiBUeXBlPSJCb29sZWFuIiAvPjxGaWVsZCBOYW1lPSJJc0FjdGl2ZSIgVHlwZT0iQm9vbGVhbiIgLz48RmllbGQgTmFtZT0iQmFua0lkIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iQnJhbmNoSWQiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJDb21wYW55SWQiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJBY3RpdmF0aW9uRGF0ZSIgVHlwZT0iRGF0ZVRpbWUiIC8+PEZpZWxkIE5hbWU9IkJhbmtBY2NvdW50SWQiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJWaWxsYWdlIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IklzU3luYyIgVHlwZT0iQm9vbGVhbiIgLz48L1ZpZXc+PC9EYXRhU2V0PjwvUmVzdWx0U2NoZW1hPjxDb25uZWN0aW9uT3B0aW9ucyBDbG9zZUNvbm5lY3Rpb249InRydWUiIC8+PC9TcWxEYXRhU291cmNlPg==" />
+    <Item3 Ref="241" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource3" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTMiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJTdG9yZWRQcm9jUXVlcnkiIE5hbWU9InNwX0dldExvY2F0aW9ucyI+PFBhcmFtZXRlciBOYW1lPSJAbG9jYXRpb25JZCIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uSW50MzIpKD9sb2NhdGlvbklkKTwvUGFyYW1ldGVyPjxQcm9jTmFtZT5zcF9HZXRMb2NhdGlvbnM8L1Byb2NOYW1lPjwvUXVlcnk+PFJlc3VsdFNjaGVtYT48RGF0YVNldCBOYW1lPSJzcWxEYXRhU291cmNlMyI+PFZpZXcgTmFtZT0ic3BfR2V0TG9jYXRpb25zIj48RmllbGQgTmFtZT0iTG9jYXRpb25JZCIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkxvY2F0aW9uQ29kZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJOYW1lIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IlBob25lIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkNvbnRhY3RQZXJzb24iIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iQWRkcmVzcyIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJDcmVhdGVkQnkiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJVcGRhdGVkQnkiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJDcmVhdGVkT24iIFR5cGU9IkRhdGVUaW1lIiAvPjxGaWVsZCBOYW1lPSJVcGRhdGVkT24iIFR5cGU9IkRhdGVUaW1lIiAvPjxGaWVsZCBOYW1lPSJJc0RlbGV0ZWQiIFR5cGU9IkJvb2xlYW4iIC8+PEZpZWxkIE5hbWU9IklzQWN0aXZlIiBUeXBlPSJCb29sZWFuIiAvPjxGaWVsZCBOYW1lPSJCYW5rSWQiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJCcmFuY2hJZCIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkNvbXBhbnlJZCIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkFjdGl2YXRpb25EYXRlIiBUeXBlPSJEYXRlVGltZSIgLz48RmllbGQgTmFtZT0iQmFua0FjY291bnRJZCIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IlZpbGxhZ2UiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iSXNTeW5jIiBUeXBlPSJCb29sZWFuIiAvPjxGaWVsZCBOYW1lPSJTaWduYXR1cmUiIFR5cGU9IlN0cmluZyIgLz48L1ZpZXc+PC9EYXRhU2V0PjwvUmVzdWx0U2NoZW1hPjxDb25uZWN0aW9uT3B0aW9ucyBDbG9zZUNvbm5lY3Rpb249InRydWUiIC8+PC9TcWxEYXRhU291cmNlPg==" />
+    <Item4 Ref="242" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource4" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTQiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJDdXN0b21TcWxRdWVyeSIgTmFtZT0iUXVlcnkiPjxTcWw+c2VsZWN0ICogZnJvbSBHcm93ZXJzIFdIRVJFIElzRGVsZXRlZD0wIEFORCBJc0FjdGl2ZT0xPC9TcWw+PC9RdWVyeT48UmVzdWx0U2NoZW1hPjxEYXRhU2V0IE5hbWU9InNxbERhdGFTb3VyY2U0Ij48VmlldyBOYW1lPSJRdWVyeSI+PEZpZWxkIE5hbWU9Ikdyb3dlcklEIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0iR3Jvd2VyQ29kZSIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJOYW1lIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkZhdGhlck5hbWUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iQ05JQyIgVHlwZT0iU3RyaW5nIiAvPjxGaWVsZCBOYW1lPSJDb250YWN0IiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9Ik1heFdlaWdodCIgVHlwZT0iU2luZ2xlIiAvPjxGaWVsZCBOYW1lPSJBZGRyZXNzIiBUeXBlPSJTdHJpbmciIC8+PEZpZWxkIE5hbWU9IkNyZWF0ZWRCeSIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IlVwZGF0ZWRCeSIgVHlwZT0iSW50MzIiIC8+PEZpZWxkIE5hbWU9IkNyZWF0ZWRPbiIgVHlwZT0iRGF0ZVRpbWUiIC8+PEZpZWxkIE5hbWU9IlVwZGF0ZWRPbiIgVHlwZT0iRGF0ZVRpbWUiIC8+PEZpZWxkIE5hbWU9IklzRGVsZXRlZCIgVHlwZT0iQm9vbGVhbiIgLz48RmllbGQgTmFtZT0iSXNBY3RpdmUiIFR5cGU9IkJvb2xlYW4iIC8+PEZpZWxkIE5hbWU9IkxvY2F0aW9uSWQiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJJc1N5bmMiIFR5cGU9IkJvb2xlYW4iIC8+PEZpZWxkIE5hbWU9IlR5cGUiIFR5cGU9IlN0cmluZyIgLz48L1ZpZXc+PC9EYXRhU2V0PjwvUmVzdWx0U2NoZW1hPjxDb25uZWN0aW9uT3B0aW9ucyBDbG9zZUNvbm5lY3Rpb249InRydWUiIC8+PC9TcWxEYXRhU291cmNlPg==" />
+    <Item5 Ref="159" ObjectType="DevExpress.DataAccess.Sql.SqlDataSource,DevExpress.DataAccess.v20.2" Name="sqlDataSource5" Base64="PFNxbERhdGFTb3VyY2UgTmFtZT0ic3FsRGF0YVNvdXJjZTUiPjxDb25uZWN0aW9uIE5hbWU9IkRlZmF1bHRDb25uZWN0aW9uIiBGcm9tQXBwQ29uZmlnPSJ0cnVlIiAvPjxRdWVyeSBUeXBlPSJTdG9yZWRQcm9jUXVlcnkiIE5hbWU9InJwdF9HcmFkZVdpc2VQdXJjaGFzZU9mZmljaWFsX1N1YjEiPjxQYXJhbWV0ZXIgTmFtZT0iQFRvZGF5RGF0ZSIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uRGF0ZVRpbWUpKD90b0RhdGUpPC9QYXJhbWV0ZXI+PFBhcmFtZXRlciBOYW1lPSJARGVwb3QiIFR5cGU9IkRldkV4cHJlc3MuRGF0YUFjY2Vzcy5FeHByZXNzaW9uIj4oU3lzdGVtLlN0cmluZykoSk9JTig/RGVwb3QpKTwvUGFyYW1ldGVyPjxQYXJhbWV0ZXIgTmFtZT0iQEdyYWRlVHlwZSIgVHlwZT0iRGV2RXhwcmVzcy5EYXRhQWNjZXNzLkV4cHJlc3Npb24iPihTeXN0ZW0uU3RyaW5nKSg/Z3JhZGVUeXBlKTwvUGFyYW1ldGVyPjxQYXJhbWV0ZXIgTmFtZT0iQEdyb3dlckNvZGUiIFR5cGU9IkRldkV4cHJlc3MuRGF0YUFjY2Vzcy5FeHByZXNzaW9uIj4oU3lzdGVtLlN0cmluZykoSk9JTig/R3Jvd2VyQ29kZSkpPC9QYXJhbWV0ZXI+PFByb2NOYW1lPnJwdF9HcmFkZVdpc2VQdXJjaGFzZV9TdWIxPC9Qcm9jTmFtZT48L1F1ZXJ5PjxSZXN1bHRTY2hlbWE+PERhdGFTZXQgTmFtZT0ic3FsRGF0YVNvdXJjZTUiPjxWaWV3IE5hbWU9InJwdF9HcmFkZVdpc2VQdXJjaGFzZU9mZmljaWFsX1N1YjEiPjxGaWVsZCBOYW1lPSJHcmFkZU5hbWUiIFR5cGU9IlN0cmluZyIgLz48RmllbGQgTmFtZT0iQmFsZXMiIFR5cGU9IkludDMyIiAvPjxGaWVsZCBOYW1lPSJLR3MiIFR5cGU9IkRvdWJsZSIgLz48RmllbGQgTmFtZT0iQW1vdW50IiBUeXBlPSJEb3VibGUiIC8+PEZpZWxkIE5hbWU9IkF2ZXJhZ2UiIFR5cGU9IkRvdWJsZSIgLz48RmllbGQgTmFtZT0idEJhbGVzIiBUeXBlPSJJbnQzMiIgLz48RmllbGQgTmFtZT0idEtHcyIgVHlwZT0iRG91YmxlIiAvPjxGaWVsZCBOYW1lPSJ0QW1vdW50IiBUeXBlPSJEb3VibGUiIC8+PEZpZWxkIE5hbWU9InRBdmVyYWdlIiBUeXBlPSJEb3VibGUiIC8+PC9WaWV3PjwvRGF0YVNldD48L1Jlc3VsdFNjaGVtYT48Q29ubmVjdGlvbk9wdGlvbnMgQ2xvc2VDb25uZWN0aW9uPSJ0cnVlIiAvPjwvU3FsRGF0YVNvdXJjZT4=" />
+  </ComponentStorage>
+  <ObjectStorage>
+    <Item1 ObjectType="DevExpress.XtraReports.Serialization.ObjectStorageInfo, DevExpress.XtraReports.v20.2" Ref="1" Content="System.Int32" Type="System.Type" />
+    <Item2 ObjectType="DevExpress.XtraReports.Serialization.ObjectStorageInfo, DevExpress.XtraReports.v20.2" Ref="3" Content="System.DateTime" Type="System.Type" />
+    <Item3 Ref="7" ObjectType="DevExpress.XtraReports.Parameters.DynamicListLookUpSettings, DevExpress.Printing.v20.2.Core" DataSource="#Ref-241" DataMember="sp_GetLocations" ValueMember="LocationId" DisplayMember="Name" />
+    <Item4 Ref="9" ObjectType="DevExpress.XtraReports.Parameters.StaticListLookUpSettings, DevExpress.Printing.v20.2.Core">
+      <LookUpValues>
+        <Item1 Ref="244" Value="#Ref-243" Description="Main Grade" />
+        <Item2 Ref="246" Value="#Ref-245" Description="Reclassified Grade" />
+      </LookUpValues>
+    </Item4>
+    <Item5 Ref="12" ObjectType="DevExpress.XtraReports.Parameters.DynamicListLookUpSettings, DevExpress.Printing.v20.2.Core" DataSource="#Ref-242" DataMember="Query" ValueMember="GrowerID" DisplayMember="GrowerCode" />
+    <Item6 ObjectType="DevExpress.XtraReports.Serialization.ObjectStorageInfo, DevExpress.XtraReports.v20.2" Ref="243" Content="Grade" Type="System.String" />
+    <Item7 ObjectType="DevExpress.XtraReports.Serialization.ObjectStorageInfo, DevExpress.XtraReports.v20.2" Ref="245" Content="Reclassified" Type="System.String" />
+  </ObjectStorage>
+</XtraReportsLayoutSerializer>

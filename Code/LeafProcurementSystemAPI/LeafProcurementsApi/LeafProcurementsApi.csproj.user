@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <DebuggerFlavor>ProjectDebugger</DebuggerFlavor>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ActiveDebugProfile>IIS Express</ActiveDebugProfile>
+    <NameOfLastUsedPublishProfile>D:\Junaid Ahmad\Leaf Project\Leaf Api\Code\LeafProcurementSystemAPI\LeafProcurementsApi\Properties\PublishProfiles\FolderProfile.pubxml</NameOfLastUsedPublishProfile>
+    <Controller_SelectedScaffolderID>ApiControllerEmptyScaffolder</Controller_SelectedScaffolderID>
+    <Controller_SelectedScaffolderCategoryPath>root/Common/Api</Controller_SelectedScaffolderCategoryPath>
+    <ShowAllFiles>false</ShowAllFiles>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="Reports\BaleInformationReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\BaleWiseIssueReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\BaleWithoutCardIssueReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DateWiseGTNReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DepotEncashmentWisePaymentReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DepotWiseBalesTrackingReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DepotWisePurchaseReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DepotWiseUnpaidVoucherReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DetailsOfTobaccoEncashmentReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\DetailsOnUncashedVoucherReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\ExportVouchersReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GeneralExportVouchersReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GLT001Report.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GLTWeightVarianceReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GoodTransferNoteReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GradeWisePurchaseOfficialReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GradeWisePurchaseReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GrowerWisePaymentReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GrowerWisePurchaseReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\GrowerWiseReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\NewStockGodownReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\OperationManagerReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\PaymentVerificationReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\PrizedLeafDispatchReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\PrizedLeafReceiptStatementReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\ProcessOrderAnalysisReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\SampleReWeightmentReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\StockAtGodownByReclassifiedGradeReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\SummaryOfGreenLeafStockReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\SummaryOfGTNsAuditedInWarehouseReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\TestReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\UserAuthHistoryReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\VerificationResultReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\VoucherInquiryReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\WarehouseWiseAuditStockReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Reports\WarehouseWiseBalesTrackingReport.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

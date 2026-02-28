@@ -1,0 +1,70 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30413.136
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LeafProcurementsApi", "LeafProcurementsApi\LeafProcurementsApi.csproj", "{7B6B45FA-EE9D-42DD-98F7-8282582762FF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LPS_Services", "LPS_Services\LPS_Services.csproj", "{1B8849E7-4272-49FC-ACCB-B5D3F779C631}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LPS_Dtos", "LPS_Dtos\LPS_Dtos.csproj", "{558208B0-660E-429A-83FE-5E09B5A1AAB0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LPS_Context", "LPS_Context\LPS_Context.csproj", "{BDD47748-89BC-4DFF-A8BA-F45B0D4E5E5C}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LPS_DataModels", "LPS_DataModels\LPS_DataModels.csproj", "{C9370060-FBC9-4FB2-9B10-A08EF2FC5568}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7B6B45FA-EE9D-42DD-98F7-8282582762FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B6B45FA-EE9D-42DD-98F7-8282582762FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B6B45FA-EE9D-42DD-98F7-8282582762FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B6B45FA-EE9D-42DD-98F7-8282582762FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1B8849E7-4272-49FC-ACCB-B5D3F779C631}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B8849E7-4272-49FC-ACCB-B5D3F779C631}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B8849E7-4272-49FC-ACCB-B5D3F779C631}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B8849E7-4272-49FC-ACCB-B5D3F779C631}.Release|Any CPU.Build.0 = Release|Any CPU
+		{558208B0-660E-429A-83FE-5E09B5A1AAB0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{558208B0-660E-429A-83FE-5E09B5A1AAB0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{558208B0-660E-429A-83FE-5E09B5A1AAB0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{558208B0-660E-429A-83FE-5E09B5A1AAB0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDD47748-89BC-4DFF-A8BA-F45B0D4E5E5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDD47748-89BC-4DFF-A8BA-F45B0D4E5E5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDD47748-89BC-4DFF-A8BA-F45B0D4E5E5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDD47748-89BC-4DFF-A8BA-F45B0D4E5E5C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9370060-FBC9-4FB2-9B10-A08EF2FC5568}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9370060-FBC9-4FB2-9B10-A08EF2FC5568}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9370060-FBC9-4FB2-9B10-A08EF2FC5568}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9370060-FBC9-4FB2-9B10-A08EF2FC5568}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7BAD93E0-79BA-40F6-80D0-CE8E858DD14D}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 6
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = https://dev.azure.com/nkuprojects
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = LeafProcurementsApi\\LeafProcurementsApi.csproj
+		SccProjectName1 = LeafProcurementsApi
+		SccLocalPath1 = LeafProcurementsApi
+		SccProjectUniqueName2 = LPS_Services\\LPS_Services.csproj
+		SccProjectName2 = LPS_Services
+		SccLocalPath2 = LPS_Services
+		SccProjectUniqueName3 = LPS_Dtos\\LPS_Dtos.csproj
+		SccProjectName3 = LPS_Dtos
+		SccLocalPath3 = LPS_Dtos
+		SccProjectUniqueName4 = LPS_Context\\LPS_Context.csproj
+		SccProjectName4 = LPS_Context
+		SccLocalPath4 = LPS_Context
+		SccProjectUniqueName5 = LPS_DataModels\\LPS_DataModels.csproj
+		SccProjectName5 = LPS_DataModels
+		SccLocalPath5 = LPS_DataModels
+	EndGlobalSection
+EndGlobal
